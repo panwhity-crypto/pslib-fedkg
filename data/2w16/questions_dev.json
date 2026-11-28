@@ -1,0 +1,889 @@
+[
+ {
+  "qid": "WD001",
+  "question": "Which film has the director who is older than the other, Colierul De Turcoaze or Leo And Loree? ",
+  "answer": "Leo And Loree",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "Colierul de turcoaze",
+   "Leo and Loree",
+   "Gheorghe Vitanidis",
+   "Jerry Paris"
+  ],
+  "evidence_nodes": [
+   "N3",
+   "N4"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD002",
+  "question": "Which film whose director was born first, The Last Paradises: On The Track Of Rare Animals or Waterlily Jaguar?",
+  "answer": "The Last Paradises: On The Track Of Rare Animals",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "The Last Paradises: On the Track of Rare Animals",
+   "Waterlily Jaguar",
+   "Eugen Schuhmacher",
+   "Melora Walters"
+  ],
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD003",
+  "question": "Which film has the director who was born earlier, The Marseille Contract or Strangers Of The Night?",
+  "answer": "Strangers Of The Night",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "The Marseille Contract",
+   "Strangers of the Night",
+   "Robert Parrish",
+   "Fred Niblo"
+  ],
+  "evidence_nodes": [
+   "N4"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD004",
+  "question": "Which film whose director is younger, Before The Bat'S Flight Is Done or Agar Tum Na Hote?",
+  "answer": "Before The Bat'S Flight Is Done",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "Before the Bat's Flight Is Done",
+   "Agar Tum Na Hote",
+   "Péter Tímár",
+   "Lekh Tandon"
+  ],
+  "evidence_nodes": [
+   "N3"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD005",
+  "question": "Which film has the director who was born earlier, Spy Of Napoleon or Song Of Dolores?",
+  "answer": "Spy Of Napoleon",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "Spy of Napoleon",
+   "Song of Dolores",
+   "Maurice Elvey",
+   "Benito Perojo"
+  ],
+  "evidence_nodes": [
+   "N1",
+   "N3",
+   "N4"
+  ],
+  "n_support_nodes": 3
+ },
+ {
+  "qid": "WD006",
+  "question": "Which film has the director died later, Too Tough To Kill or Jhoothi?",
+  "answer": "Jhoothi",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "Too Tough to Kill",
+   "Jhoothi",
+   "D. Ross Lederman",
+   "Hrishikesh Mukherjee"
+  ],
+  "evidence_nodes": [
+   "N3",
+   "N4"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD007",
+  "question": "Which film has the director who died later, Majhli Didi or Dream Of The Rhine?",
+  "answer": "Majhli Didi",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "Majhli Didi",
+   "Dream of the Rhine",
+   "Hrishikesh Mukherjee",
+   "Herbert Selpin"
+  ],
+  "evidence_nodes": [
+   "N3",
+   "N4"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD008",
+  "question": "Which film has the director died first, To Mary – With Love or Five Little Peppers And How They Grew?",
+  "answer": "To Mary – With Love",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "To Mary – with Love",
+   "Five Little Peppers and How They Grew",
+   "John Cromwell (director)",
+   "Charles Barton (director)"
+  ],
+  "evidence_nodes": [
+   "N4"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD009",
+  "question": "Which film has the director died later, Tenth Avenue Angel or Brink Of Life?",
+  "answer": "Brink Of Life",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "Tenth Avenue Angel",
+   "Brink of Life",
+   "Roy Rowland (film director)",
+   "Ingmar Bergman"
+  ],
+  "evidence_nodes": [
+   "N3",
+   "N4"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD010",
+  "question": "Which film whose director is younger, Wolves Of The North or Action In Arabia?",
+  "answer": "Action In Arabia",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "Wolves of the North",
+   "Action in Arabia",
+   "William Duncan (actor)",
+   "Léonide Moguy"
+  ],
+  "evidence_nodes": [
+   "N3",
+   "N4"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD011",
+  "question": "Which film has the director born earlier, Mummy & Me or Gideon And Samson: Great Leaders Of The Bible?",
+  "answer": "Gideon And Samson: Great Leaders Of The Bible",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "Mummy & Me",
+   "Gideon and Samson: Great Leaders of the Bible",
+   "Jeethu Joseph",
+   "Marcello Baldi"
+  ],
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD012",
+  "question": "Which film has the director who was born later, Il Diavolo In Convento or The Big Broadcast Of 1936?",
+  "answer": "The Big Broadcast Of 1936",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "Il Diavolo in convento",
+   "The Big Broadcast of 1936",
+   "Nunzio Malasomma",
+   "Norman Taurog"
+  ],
+  "evidence_nodes": [
+   "N3",
+   "N4"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD013",
+  "question": "Do both directors of films Júdás and The Wilby Conspiracy share the same nationality?",
+  "answer": "yes",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "Júdás",
+   "The Wilby Conspiracy",
+   "Michael Curtiz",
+   "Ralph Nelson"
+  ],
+  "evidence_nodes": [
+   "N4"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD014",
+  "question": "Which film whose director is younger, I Think They Call Him John or Tahaan?",
+  "answer": "Tahaan",
+  "category": "bridge_comparison",
+  "support_titles": [
+   "I Think They Call Him John",
+   "Tahaan",
+   "John Krish",
+   "Santosh Sivan"
+  ],
+  "evidence_nodes": [
+   "N3"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD015",
+  "question": "Which film was released first, Garçon Stupide or A Groom From The Other World?",
+  "answer": "A Groom From The Other World",
+  "category": "comparison",
+  "support_titles": [
+   "Garçon stupide",
+   "A Groom from the Other World"
+  ],
+  "evidence_nodes": [
+   "N3"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD016",
+  "question": "Are the bands Super Wild Horses and Blood, Sweat & Tears, from the same country?",
+  "answer": "no",
+  "category": "comparison",
+  "support_titles": [
+   "Super Wild Horses",
+   "Blood, Sweat & Tears"
+  ],
+  "evidence_nodes": [
+   "N5"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD017",
+  "question": "Which film was released earlier, Karla'S World or Dharti?",
+  "answer": "Dharti",
+  "category": "comparison",
+  "support_titles": [
+   "Karla's World",
+   "Dharti"
+  ],
+  "evidence_nodes": [
+   "N3"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD018",
+  "question": "Are Vasilyevsky Island and Preobrazheniya Island located in the same country?",
+  "answer": "yes",
+  "category": "comparison",
+  "support_titles": [
+   "Vasilyevsky Island",
+   "Preobrazheniya Island"
+  ],
+  "evidence_nodes": [
+   "N5"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD019",
+  "question": "Which one was established first, Shriro or Tj Ryan Foundation?",
+  "answer": "Shriro",
+  "category": "comparison",
+  "support_titles": [
+   "Shriro",
+   "TJ Ryan Foundation"
+  ],
+  "evidence_nodes": [
+   "N1",
+   "N5"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD020",
+  "question": "Are both The Pledge (Film) and Mother Of George from the same country?",
+  "answer": "yes",
+  "category": "comparison",
+  "support_titles": [
+   "The Pledge (film)",
+   "Mother of George"
+  ],
+  "evidence_nodes": [
+   "N3"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD021",
+  "question": "Who died later, Charles Fechter or Félix De Blochausen?",
+  "answer": "Félix De Blochausen",
+  "category": "comparison",
+  "support_titles": [
+   "Charles Fechter",
+   "Félix de Blochausen"
+  ],
+  "evidence_nodes": [
+   "N1",
+   "N2"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD022",
+  "question": "Who was born earlier, Elmer W. Conti or Seth Joshua?",
+  "answer": "Seth Joshua",
+  "category": "comparison",
+  "support_titles": [
+   "Elmer W. Conti",
+   "Seth Joshua"
+  ],
+  "evidence_nodes": [
+   "N1"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD023",
+  "question": "Was Jorge Ledezma or Yuliya Baraley born first?",
+  "answer": "Jorge Ledezma",
+  "category": "comparison",
+  "support_titles": [
+   "Jorge Ledezma",
+   "Yuliya Baraley"
+  ],
+  "evidence_nodes": [
+   "N1"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD024",
+  "question": "Who is younger, Amir Temraz or Sophie Ingle?",
+  "answer": "Sophie Ingle",
+  "category": "comparison",
+  "support_titles": [
+   "Amir Temraz",
+   "Sophie Ingle"
+  ],
+  "evidence_nodes": [
+   "N1"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD025",
+  "question": "Are the movies Amy (2015 Film) and Manhattan Angel, from the same country?",
+  "answer": "no",
+  "category": "comparison",
+  "support_titles": [
+   "Amy (2015 film)",
+   "Manhattan Angel"
+  ],
+  "evidence_nodes": [
+   "N3",
+   "N4"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD026",
+  "question": "Who was born first out of A. K. M. Nurul Islam and Lajos Kelemen?",
+  "answer": "A. K. M. Nurul Islam",
+  "category": "comparison",
+  "support_titles": [
+   "A. K. M. Nurul Islam",
+   "Lajos Kelemen"
+  ],
+  "evidence_nodes": [
+   "N1"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD027",
+  "question": "Which film came out earlier, A Jester'S Tale or Ang Kwento Ni Mabuti?",
+  "answer": "A Jester'S Tale",
+  "category": "comparison",
+  "support_titles": [
+   "A Jester's Tale",
+   "Ang Kwento Ni Mabuti"
+  ],
+  "evidence_nodes": [
+   "N3"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD028",
+  "question": "Which film came out first, Run The Race or Cup-Tie Honeymoon?",
+  "answer": "Cup-Tie Honeymoon",
+  "category": "comparison",
+  "support_titles": [
+   "Run the Race",
+   "Cup-tie Honeymoon"
+  ],
+  "evidence_nodes": [
+   "N3",
+   "N4"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD029",
+  "question": "Who lived longer, Bernhard Afinger or Melvin Kranzberg?",
+  "answer": "Melvin Kranzberg",
+  "category": "comparison",
+  "support_titles": [
+   "Bernhard Afinger",
+   "Melvin Kranzberg"
+  ],
+  "evidence_nodes": [
+   "N1"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD030",
+  "question": "Where was the place of burial of Medan, Son Of Abraham's father?",
+  "answer": "Cave of the Patriarchs",
+  "category": "compositional",
+  "support_titles": [
+   "Medan, son of Abraham",
+   "Abraham"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD031",
+  "question": "Where was the place of death of Maurice, Prince Of Orange's father?",
+  "answer": "Delft",
+  "category": "compositional",
+  "support_titles": [
+   "Maurice, Prince of Orange",
+   "William the Silent"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD032",
+  "question": "Where was the place of burial of Parysatis Ii's husband?",
+  "answer": "Alexandria",
+  "category": "compositional",
+  "support_titles": [
+   "Parysatis II",
+   "Alexander the Great"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD033",
+  "question": "Where was the director of film Eight Days A Week (Film) born?",
+  "answer": "Rockville",
+  "category": "compositional",
+  "support_titles": [
+   "Eight Days a Week (film)",
+   "Michael Davis (director)"
+  ],
+  "evidence_nodes": [
+   "N3"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD034",
+  "question": "Where was the place of death of Princess Yolanda Of Savoy's father?",
+  "answer": "Alexandria, Egypt",
+  "category": "compositional",
+  "support_titles": [
+   "Princess Yolanda of Savoy",
+   "Victor Emmanuel III of Italy"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD035",
+  "question": "Where was the husband of Serena Evans born?",
+  "answer": "Evesham, Worcestershire",
+  "category": "compositional",
+  "support_titles": [
+   "Serena Evans",
+   "Daniel Flynn (actor)"
+  ],
+  "evidence_nodes": [
+   "N1"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD036",
+  "question": "What nationality is Lord Frederick Cavendish-Bentinck's father?",
+  "answer": "Great Britain",
+  "category": "compositional",
+  "support_titles": [
+   "Lord Frederick Cavendish-Bentinck",
+   "William Cavendish-Bentinck, 3rd Duke of Portland"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD037",
+  "question": "When did Lord George Scott's father die?",
+  "answer": "5 November 1914",
+  "category": "compositional",
+  "support_titles": [
+   "Lord George Scott",
+   "William Montagu Douglas Scott, 6th Duke of Buccleuch"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD038",
+  "question": "Where did the director of film Hurricane At Pilgrim Hill die?",
+  "answer": "Newport Beach",
+  "category": "compositional",
+  "support_titles": [
+   "Hurricane at Pilgrim Hill",
+   "Richard L. Bare"
+  ],
+  "evidence_nodes": [
+   "N4"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD039",
+  "question": "Who is the spouse of the director of film Apprentice To Murder?",
+  "answer": "Dorothy Thomas",
+  "category": "compositional",
+  "support_titles": [
+   "Apprentice to Murder",
+   "Ralph L. Thomas"
+  ],
+  "evidence_nodes": [
+   "N3"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD040",
+  "question": "What is the date of death of Alfonso Pérez De Guzmán, 5Th Duke Of Medina Sidonia's father?",
+  "answer": "1507",
+  "category": "compositional",
+  "support_titles": [
+   "Alfonso Pérez de Guzmán, 5th Duke of Medina Sidonia",
+   "Juan Alfonso Pérez de Guzmán, 3rd Duke of Medina Sidonia"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD041",
+  "question": "Who is the spouse of the director of film Where Mountains Float?",
+  "answer": "Astrid Henning-Jensen",
+  "category": "compositional",
+  "support_titles": [
+   "Where Mountains Float",
+   "Bjarne Henning-Jensen"
+  ],
+  "evidence_nodes": [
+   "N3",
+   "N4"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD042",
+  "question": "Where was the place of death of Nana Saheb's father?",
+  "answer": "Bithoor",
+  "category": "compositional",
+  "support_titles": [
+   "Nana Saheb",
+   "Baji Rao II"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD043",
+  "question": "Where was the place of death of Sirikit's husband?",
+  "answer": "Siriraj Hospital",
+  "category": "compositional",
+  "support_titles": [
+   "Sirikit",
+   "Bhumibol Adulyadej"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD044",
+  "question": "Where was the place of death of Archibald Hamilton (1790–1815)'s father?",
+  "answer": "Beaufort",
+  "category": "compositional",
+  "support_titles": [
+   "Archibald Hamilton (1790–1815)",
+   "Paul Hamilton (politician)"
+  ],
+  "evidence_nodes": [
+   "N1",
+   "N2"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD045",
+  "question": "Which country the director of film Hardcase (1972 Film) is from?",
+  "answer": "Argentinian",
+  "category": "compositional",
+  "support_titles": [
+   "Hardcase (1972 film)",
+   "John Llewellyn Moxey"
+  ],
+  "evidence_nodes": [
+   "N4"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD046",
+  "question": "What nationality is the composer of song Mere Rashke Qamar?",
+  "answer": "Pakistan",
+  "category": "compositional",
+  "support_titles": [
+   "Mere Rashke Qamar",
+   "Nusrat Fateh Ali Khan"
+  ],
+  "evidence_nodes": [
+   "N1",
+   "N5"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD047",
+  "question": "Where was the place of death of Joseph Ferdinand Of Bavaria's father?",
+  "answer": "Munich",
+  "category": "compositional",
+  "support_titles": [
+   "Joseph Ferdinand of Bavaria",
+   "Maximilian II Emanuel, Elector of Bavaria"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD048",
+  "question": "What nationality is the director of film Yeh Gulistan Hamara?",
+  "answer": "Afghanistan",
+  "category": "compositional",
+  "support_titles": [
+   "Yeh Gulistan Hamara",
+   "Atma Ram"
+  ],
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD049",
+  "question": "Where was the composer of film Mask In Blue (1953 Film) born?",
+  "answer": "Vienna",
+  "category": "compositional",
+  "support_titles": [
+   "Mask in Blue (1953 film)",
+   "Fred Raymond"
+  ],
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "n_support_nodes": 2
+ },
+ {
+  "qid": "WD050",
+  "question": "Where was the father of Emilio Azcárraga Milmo born?",
+  "answer": "Tampico",
+  "category": "compositional",
+  "support_titles": [
+   "Emilio Azcárraga Milmo",
+   "Emilio Azcárraga Vidaurreta"
+  ],
+  "evidence_nodes": [
+   "N1"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD051",
+  "question": "Which country the composer of song Cry Over Me is from?",
+  "answer": "American",
+  "category": "compositional",
+  "support_titles": [
+   "Cry Over Me",
+   "Diane Warren"
+  ],
+  "evidence_nodes": [
+   "N5"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD052",
+  "question": "What is the place of birth of Archduchess Maria Immakulata Of Austria's mother?",
+  "answer": "Naples",
+  "category": "compositional",
+  "support_titles": [
+   "Archduchess Maria Immakulata of Austria",
+   "Princess Maria Immaculata of Bourbon-Two Sicilies (1844–1899)"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD053",
+  "question": "Which country the composer of film Brecha (2009 Film) is from?",
+  "answer": "Argentine",
+  "category": "compositional",
+  "support_titles": [
+   "Brecha (2009 film)",
+   "Iván Noel"
+  ],
+  "evidence_nodes": [
+   "N3"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD054",
+  "question": "Where was the performer of song Netflix (Song) born?",
+  "answer": "College Park, Georgia",
+  "category": "compositional",
+  "support_titles": [
+   "Netflix (song)",
+   "2 Chainz"
+  ],
+  "evidence_nodes": [
+   "N5"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD055",
+  "question": "Who is the paternal grandfather of Jordan Ii Of Capua?",
+  "answer": "Richard I of Capua",
+  "category": "inference",
+  "support_titles": [
+   "Jordan II of Capua",
+   "Jordan I of Capua"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD056",
+  "question": "Who is Philippe, Duke Of Anjou's maternal grandfather?",
+  "answer": "Stanisław Leszczyński",
+  "category": "inference",
+  "support_titles": [
+   "Philippe, Duke of Anjou",
+   "Marie Leszczyńska"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD057",
+  "question": "Who is Jan Iii Of Oświęcim's paternal grandfather?",
+  "answer": "Jan I the Scholastic",
+  "category": "inference",
+  "support_titles": [
+   "Jan III of Oświęcim",
+   "Jan II of Oświęcim"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD058",
+  "question": "Who is the father-in-law of Elizabeth Somerset, Baroness Herbert?",
+  "answer": "Henry Beaufort",
+  "category": "inference",
+  "support_titles": [
+   "Elizabeth Somerset, Baroness Herbert",
+   "Charles Somerset, 1st Earl of Worcester"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD059",
+  "question": "Who is the father-in-law of Margaretha Van Mechelen?",
+  "answer": "William the Silent",
+  "category": "inference",
+  "support_titles": [
+   "Margaretha van Mechelen",
+   "Maurice, Prince of Orange"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ },
+ {
+  "qid": "WD060",
+  "question": "Who is Felicia Of Roucy's mother-in-law?",
+  "answer": "Ermesinda of Bigorre",
+  "category": "inference",
+  "support_titles": [
+   "Felicia of Roucy",
+   "Sancho Ramírez"
+  ],
+  "evidence_nodes": [
+   "N2"
+  ],
+  "n_support_nodes": 1
+ }
+]

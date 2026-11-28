@@ -1,0 +1,120 @@
+# 基于分布式推理的公安图书馆跨馆联邦检索
+
+本仓库包含论文《基于分布式推理的公安图书馆跨馆联邦检索研究》使用的数据集与代码。
+
+## 目录结构
+
+```
+data/
+  sd3/                     PSLib-QA 数据集
+    N1/ … N5/              5 个节点的馆藏，docs.json 为文献，images/ 为附图
+    world.json             虚构案例的基本要素（标准答案来源）
+    questions.json         开发集（5 类问题，120 题）
+    questions_agg_dev.json 开发集（关联汇总类，40 题）
+    questions_devdesc3.json 开发集补充题（仅用于训练 RAGRoute 路由网络）
+    questions_test16.json  测试集（5 类问题，200 题）
+    questions_agg_test.json 测试集（关联汇总类，40 题）
+    questions_test6.json   测试集合并文件（6 类问题，240 题）
+  2w16/                    2WikiMultiHopQA 划分
+    N1/ … N5/              5 个节点的段落
+    questions_dev.json     开发集（60 题）
+    questions_test.json    测试集（700 题）
+  filler_bank.json         生成语料时使用的通用段落句库
+src/
+  fk16.py                  本文方法：分馆本地检索与拒答、中心馆对各馆答案的融合与校验、按查询结构的分步与并行下发，另含析因实验用的集中式推理变体
+  fedkg.py                 节点索引构建与查询编码
+  baselines_orig.py        对比方法 FedRAG 与 RAGRoute（原设置与对齐设置）
+  metrics.py               评价指标（Fac-F1 等）
+  llm.py                   模型调用、缓存与并发
+run16.py                   实验运行入口
+build_sd3k.py              构建 PSLib-QA 各节点的知识图谱索引
+final_tables.py            汇总论文表3至表7的结果，包括显著性检验、上传字数与原文重合比例
+gen_sd.py 等               数据集生成脚本，见下文
+```
+
+## 环境
+
+Python 3.10 及以上。
+
+```
+pip install -r requirements.txt
+```
+
+模型通过阿里云百炼（DashScope）的 OpenAI 兼容接口调用。密钥通过环境变量提供，二选一：
+
+```
+export DASHSCOPE_API_KEY=你的密钥
+# 或
+export DASHSCOPE_KEY_FILE=存放密钥的文件路径
+```
+
+论文实验使用的模型配置：
+
+```
+export NODE_MODEL=qwen-flash CENTER_MODEL=qwen-flash SUM_MODEL=qwen-flash EVAL_MODEL=qwen-flash
+export VL_MODEL=qwen3-vl-plus EMB_MODEL=text-embedding-v4
+```
+
+## 运行实验
+
+先构建 PSLib-QA 的节点索引（2WikiMultiHopQA 的索引在首次运行时自动构建）：
+
+```
+python build_sd3k.py
+```
+
+运行各方法，结果写入 `results/<数据集>_<划分>/<方法>.jsonl`：
+
+```
+# PSLib-QA 测试集
+for m in ours nostep noid single central fedrag_o ragroute fedrag_al ragroute_al ans1 ev1 ev; do
+  python run16.py sd3 test6 $m
+done
+# 2WikiMultiHopQA 测试集
+for m in ours nopar nostep single central fedrag_o ragroute fedrag_al ragroute_al ans1 ev1 ev; do
+  python run16.py 2w16 test $m
+done
+```
+
+方法名称：
+
+| 名称 | 含义 |
+|---|---|
+| ours | 本文方法 |
+| nopar | 去掉并行拆分 |
+| nostep | 去掉分步下发 |
+| noid | 去掉标识符匹配 |
+| single | 单节点参照 |
+| central | 集中式参照 |
+| fedrag_o | FedRAG 原设置 |
+| ragroute | RAGRoute 原设置 |
+| fedrag_al | FedRAG 对齐设置 |
+| ragroute_al | RAGRoute 对齐设置 |
+| ans1 | 析因实验：分布式推理、单轮 |
+| ev1 | 析因实验：集中式推理、单轮 |
+| ev | 析因实验：集中式推理、多轮 |
+
+汇总结果（精确率、召回率与 2WikiMultiHopQA 的答案抽取会调用评测模型）：
+
+```
+python final_tables.py
+```
+
+各模型的 temperature 均为 0，模型调用结果缓存在 `src/cache/llm.sqlite`。
+
+## 数据集生成
+
+PSLib-QA 中的案例、人名与机构均为虚构。生成顺序如下：
+
+```
+python make_filler.py      # 生成通用段落句库 data/filler_bank.json（调用模型，仓库中已附生成结果）
+python gen_sd.py           # 生成虚构案例要素、语料、附图与开发集，输出 data/sd
+python gen_test16.py       # 生成 5 类问题的测试集
+python make_sd2.py         # 按馆藏体例重排文献，输出 data/sd2
+python make_sd3.py         # 统一案例编号格式，输出 data/sd3
+python make_agg_sd3.py     # 生成关联汇总类问题
+```
+
+`questions_test6.json` 由 `questions_test16.json` 与 `questions_agg_test.json` 合并得到。`gen_sd.py` 中的 `FONT` 需改为本机可用的中文字体路径。
+
+2WikiMultiHopQA 的划分由 `prep_2w16.py` 生成，原始数据为 HippoRAG 发布的 1000 题子集，需放在 `data/2w/raw/2wikimultihopqa.json`。

@@ -1,0 +1,11 @@
+openai>=1.0
+numpy
+networkx
+python-igraph
+leidenalg
+requests
+nltk
+scikit-learn
+pillow
+jieba
+gmssl

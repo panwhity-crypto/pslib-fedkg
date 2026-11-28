@@ -1,0 +1,3263 @@
+[
+ {
+  "qid": "T001",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-3972所述警情发生的时间和地点是什么？",
+  "answer": "2024年1月28日20时20分，南湖区湖滨路网吧附近。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D073"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T002",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-4279中，报警人陈述的涉案财物损失价值是多少？",
+  "answer": "约3600元。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D091"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T003",
+  "category": "案件信息提取",
+  "question": "案例DC-2023-6508由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警汤某雪负责跟进；作案人系冒充熟人借钱作案。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D032"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T004",
+  "category": "案件信息提取",
+  "question": "案例DC-2023-8882所述警情发生的时间和地点是什么？",
+  "answer": "2023年10月6日0时23分，南湖区金桥路城中村出租屋附近。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D033"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T005",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-2143所述警情发生的时间和地点是什么？",
+  "answer": "2024年6月11日22时23分，东城区和平路网吧附近。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D003"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T006",
+  "category": "案件信息提取",
+  "question": "案例XC-2024-8659所述警情发生的时间和地点是什么？",
+  "answer": "2024年6月8日5时33分，西城区西环路物流园附近。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D035"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T007",
+  "category": "案件信息提取",
+  "question": "案例XC-2024-3496由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警文某敏负责跟进；作案人系以刷单返利为名诱骗转账作案。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D095"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T008",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-8033所述警情发生的时间和地点是什么？",
+  "answer": "2024年9月1日15时48分，东城区滨江大道城中村出租屋附近。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D010"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T009",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-3396所述警情发生的时间和地点是什么？",
+  "answer": "2024年1月26日6时59分，南湖区湖滨路夜市附近。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D072"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T010",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-5276中，报警人陈述的涉案财物损失价值是多少？",
+  "answer": "约6800元。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D081"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T011",
+  "category": "案件信息提取",
+  "question": "案例XC-2023-4256所述警情发生的时间和地点是什么？",
+  "answer": "2023年1月13日11时12分，西城区西关巷地铁站B口附近。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D055"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T012",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-2394由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警董某芳负责跟进；作案人系从未关闭的窗户攀爬进入作案。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D019"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T013",
+  "category": "案件信息提取",
+  "question": "案例DC-2023-7085由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警黄某晨负责跟进；作案人系撬压防盗门锁芯作案。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D086"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T014",
+  "category": "案件信息提取",
+  "question": "案例DC-2023-1094中，报警人陈述的涉案财物损失价值是多少？",
+  "answer": "约1800元。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D063"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T015",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-9188所述警情发生的时间和地点是什么？",
+  "answer": "2024年8月21日22时25分，东城区和平路商业广场附近。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D029"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T016",
+  "category": "案件信息提取",
+  "question": "案例XC-2023-5912由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警任某凯负责跟进；作案人系冒充熟人借钱作案。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D081"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T017",
+  "category": "案件信息提取",
+  "question": "案例XC-2024-3750由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警徐某毅负责跟进；作案人系利用改装万能钥匙打开车锁作案。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D075"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T018",
+  "category": "案件信息提取",
+  "question": "案例XC-2023-9884由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警沈某梅负责跟进；作案人系在公交车上用刀片划包作案。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D067"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T019",
+  "category": "案件信息提取",
+  "question": "案例XC-2024-6637由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警张某欣负责跟进；作案人系冒充公检法人员以涉嫌洗钱为由要求转账作案。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D082"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T020",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-1943中，报警人陈述的涉案财物损失价值是多少？",
+  "answer": "约46000元。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D040"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T021",
+  "category": "案件信息提取",
+  "question": "案例XC-2024-4611由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警蔡某伟负责跟进；作案人系在公交车上用刀片划包作案。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D039"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T022",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-2151由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警曾某洋负责跟进；作案人系在公交车上用刀片划包作案。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D046"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T023",
+  "category": "案件信息提取",
+  "question": "案例DC-2023-5700由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警许某雪负责跟进；作案人系从未关闭的窗户攀爬进入作案。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D030"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T024",
+  "category": "案件信息提取",
+  "question": "案例DC-2023-7531由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警何某涛负责跟进；作案人系冒充公检法人员以涉嫌洗钱为由要求转账作案。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D048"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T025",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-9334由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警赵某梅负责跟进；作案人系冒充电商客服以退款为由诱导转账作案。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D025"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T026",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-3879所述警情发生的时间和地点是什么？",
+  "answer": "2024年8月12日1时07分，东城区东湖巷农贸市场附近。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D109"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T027",
+  "category": "案件信息提取",
+  "question": "案例DC-2023-6830中，报警人陈述的涉案财物损失价值是多少？",
+  "answer": "约23000元。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D018"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T028",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-1229所述警情发生的时间和地点是什么？",
+  "answer": "2024年7月20日14时52分，南湖区湖滨路网吧附近。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D011"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T029",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-6142中，报警人陈述的涉案财物损失价值是多少？",
+  "answer": "约2400元。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D014"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T030",
+  "category": "案件信息提取",
+  "question": "案例XC-2024-6217所述警情发生的时间和地点是什么？",
+  "answer": "2024年6月24日18时58分，西城区青年路夜市附近。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D052"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T031",
+  "category": "案件信息提取",
+  "question": "案例XC-2023-4203中，报警人陈述的涉案财物损失价值是多少？",
+  "answer": "约800元。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D001"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T032",
+  "category": "案件信息提取",
+  "question": "案例XC-2023-7827所述警情发生的时间和地点是什么？",
+  "answer": "2023年10月14日1时12分，北山区松林路地铁站B口附近。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D026"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T033",
+  "category": "案件信息提取",
+  "question": "案例DC-2023-1132所述警情发生的时间和地点是什么？",
+  "answer": "2023年1月2日13时46分，东城区滨江大道农贸市场附近。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D034"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T034",
+  "category": "案件信息提取",
+  "question": "案例XC-2024-9361中，报警人陈述的涉案财物损失价值是多少？",
+  "answer": "约6800元。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D092"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T035",
+  "category": "案件信息提取",
+  "question": "案例XC-2024-3047由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警林某波负责跟进；作案人系冒充电商客服以退款为由诱导转账作案。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D091"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T036",
+  "category": "案件信息提取",
+  "question": "案例XC-2023-5178由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警石某磊负责跟进；作案人系使用强磁开锁器破坏车锁作案。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D013"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T037",
+  "category": "案件信息提取",
+  "question": "案例XC-2024-7955所述警情发生的时间和地点是什么？",
+  "answer": "2024年9月6日11时10分，西城区西关巷夜市附近。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D014"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T038",
+  "category": "案件信息提取",
+  "question": "案例DC-2024-1583由哪位民警负责跟进？作案人采用了什么手法？",
+  "answer": "由民警邓某婷负责跟进；作案人系趁夜间翻越围墙进入作案。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D064"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T039",
+  "category": "案件信息提取",
+  "question": "案例DC-2023-7349中，报警人陈述的涉案财物损失价值是多少？",
+  "answer": "约4500元。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D008"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T040",
+  "category": "案件信息提取",
+  "question": "案例XC-2024-3030中，报警人陈述的涉案财物损失价值是多少？",
+  "answer": "约8800元。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D015"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T041",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-3386中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第13条（入室盗窃）；涉案价值3600元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D076",
+   "N4:art13"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T042",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2023-6214中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第12条（盗窃电动车）；涉案价值1200元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D028",
+   "N4:art12"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T043",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-6917中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第21条（电信网络诈骗）；涉案价值46000元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D053",
+   "N4:art21"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T044",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2023-1119中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第13条（入室盗窃）；涉案价值1200元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D048",
+   "N4:art13"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T045",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2023-9884中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第14条（扒窃）；涉案价值46000元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D067",
+   "N4:art14"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T046",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-2600中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第14条（扒窃）；涉案价值2600元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D063",
+   "N4:art14"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T047",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2023-6508中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第21条（电信网络诈骗）；涉案价值46000元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D032",
+   "N4:art21"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T048",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2023-5912中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第21条（电信网络诈骗）；涉案价值2600元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D081",
+   "N4:art21"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T049",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-4621中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第12条（盗窃电动车）；涉案价值800元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D029",
+   "N4:art12"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T050",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2023-4026中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第12条（盗窃电动车）；涉案价值1800元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D036",
+   "N4:art12"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T051",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-5321中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第21条（电信网络诈骗）；涉案价值800元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D031",
+   "N4:art21"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T052",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-4811中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第12条（盗窃电动车）；涉案价值12000元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D005",
+   "N4:art12"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T053",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2024-7446中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第13条（入室盗窃）；涉案价值4500元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D020",
+   "N4:art13"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T054",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2023-6517中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第51条（非法收购废旧金属）；涉案价值46000元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D105",
+   "N4:art51"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T055",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2024-2151中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第14条（扒窃）；涉案价值2400元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D046",
+   "N4:art14"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T056",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2023-7588中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第14条（扒窃）；涉案价值8800元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D090",
+   "N4:art14"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T057",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2023-5773中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第13条（入室盗窃）；涉案价值2400元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D027",
+   "N4:art13"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T058",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2024-1167中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第13条（入室盗窃）；涉案价值1200元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D108",
+   "N4:art13"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T059",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-4611中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第14条（扒窃）；涉案价值5200元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D039",
+   "N4:art14"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T060",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2023-7531中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第21条（电信网络诈骗）；涉案价值15600元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D048",
+   "N4:art21"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T061",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2023-7349中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第13条（入室盗窃）；涉案价值4500元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D008",
+   "N4:art13"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T062",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2023-6253中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第51条（非法收购废旧金属）；涉案价值1500元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D110",
+   "N4:art51"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T063",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2024-5703中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第13条（入室盗窃）；涉案价值3600元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D078",
+   "N4:art13"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T064",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-5303中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第12条（盗窃电动车）；涉案价值23000元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D097",
+   "N4:art12"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T065",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2023-9556中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第13条（入室盗窃）；涉案价值15600元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D018",
+   "N4:art13"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T066",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2023-4611中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第14条（扒窃）；涉案价值2600元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D066",
+   "N4:art14"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T067",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2024-6142中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第14条（扒窃）；涉案价值2400元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D014",
+   "N4:art14"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T068",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2023-4852中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第14条（扒窃）；涉案价值1800元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D019",
+   "N4:art14"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T069",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-6404中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第21条（电信网络诈骗）；涉案价值1500元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D106",
+   "N4:art21"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T070",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2024-4958中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第12条（盗窃电动车）；涉案价值3200元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D007",
+   "N4:art12"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T071",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-8007中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第51条（非法收购废旧金属）；涉案价值2400元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D100",
+   "N4:art51"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T072",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2023-5317中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第14条（扒窃）；涉案价值800元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D051",
+   "N4:art14"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T073",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2023-2242中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第51条（非法收购废旧金属）；涉案价值23000元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D103",
+   "N4:art51"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T074",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例XC-2024-9532中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第21条（电信网络诈骗）；涉案价值6800元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N2-D032",
+   "N4:art21"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T075",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2023-4961中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第12条（盗窃电动车）；涉案价值4500元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D026",
+   "N4:art12"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T076",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2024-8033中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第21条（电信网络诈骗）；涉案价值1200元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D010",
+   "N4:art21"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T077",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2023-6562中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第21条（电信网络诈骗）；涉案价值1500元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D001",
+   "N4:art21"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T078",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2023-1222中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第12条（盗窃电动车）；涉案价值1500元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D035",
+   "N4:art12"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T079",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2024-7284中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第13条（入室盗窃）；涉案价值1500元，按该条规定应按刑事案件立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D085",
+   "N4:art13"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T080",
+  "category": "法律条文匹配",
+  "question": "依据《云川市公安机关治安与刑事案件分类办理规范（试行）》，案例DC-2024-1301中的行为应适用第几条？按该条规定应如何处理？",
+  "answer": "适用第51条（非法收购废旧金属）；涉案价值2600元，按该条规定应处拘留（行政处罚）。",
+  "evidence_nodes": [
+   "N1",
+   "N4"
+  ],
+  "evidence_docs": [
+   "N1-D068",
+   "N4:art51"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T081",
+  "category": "案情关联分析",
+  "question": "案例XC-2024-4611的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为郭某鹏，还涉及DC-2023-1969、XC-2023-5314；共同作案手法为在公交车上用刀片划包。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D041",
+   "N2-D038",
+   "N2-D039",
+   "N3-D078",
+   "N3-D079",
+   "N3-D080"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T082",
+  "category": "案情关联分析",
+  "question": "案例XC-2024-3030的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为何某明，还涉及XC-2024-7955；共同作案手法为撬压防盗门锁芯。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D014",
+   "N2-D015",
+   "N3-D031",
+   "N3-D032"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T083",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-3722的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为邱某洋，还涉及XC-2023-7502、DC-2023-6468；共同作案手法为冒充电商客服以退款为由诱导转账。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D003",
+   "N1-D004",
+   "N2-D004",
+   "N3-D006",
+   "N3-D007",
+   "N3-D008"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T084",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-3445的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为薛某燕，还涉及DC-2024-8506、XC-2023-6190、DC-2024-7105；共同作案手法为冒充公检法人员以涉嫌洗钱为由要求转账。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D042",
+   "N2-D040",
+   "N2-D041",
+   "N1-D043",
+   "N3-D081",
+   "N3-D082",
+   "N3-D083",
+   "N3-D084"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T085",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-8450的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为易某浩，还涉及DC-2023-6830、XC-2023-7386、DC-2024-2394；共同作案手法为从未关闭的窗户攀爬进入。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D018",
+   "N2-D016",
+   "N2-D017",
+   "N1-D019",
+   "N3-D033",
+   "N3-D034",
+   "N3-D035",
+   "N3-D036"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T086",
+  "category": "案情关联分析",
+  "question": "案例DC-2024-9188的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为李某强，还涉及XC-2024-8597；共同作案手法为冒充电商客服以退款为由诱导转账。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D027",
+   "N1-D029",
+   "N3-D055",
+   "N3-D056"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T087",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-4232的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为陆某宁，还涉及DC-2023-4961、XC-2024-6858；共同作案手法为利用改装万能钥匙打开车锁。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D026",
+   "N2-D022",
+   "N2-D023",
+   "N3-D047",
+   "N3-D048",
+   "N3-D049"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T088",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-7209的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为赵某旭，还涉及DC-2023-4026、DC-2023-4572；共同作案手法为使用强磁开锁器破坏车锁。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D036",
+   "N1-D036",
+   "N1-D037",
+   "N3-D071",
+   "N3-D072",
+   "N3-D073"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T089",
+  "category": "案情关联分析",
+  "question": "案例DC-2024-3041的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为杨某颖，还涉及DC-2023-5700、XC-2024-3799；共同作案手法为从未关闭的窗户攀爬进入。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D030",
+   "N2-D030",
+   "N1-D031",
+   "N3-D059",
+   "N3-D060",
+   "N3-D061"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T090",
+  "category": "案情关联分析",
+  "question": "案例XC-2024-9532的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为林某辉，还涉及XC-2024-5321、DC-2023-6508、DC-2023-8882；共同作案手法为冒充熟人借钱。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D031",
+   "N2-D032",
+   "N1-D032",
+   "N1-D033",
+   "N3-D062",
+   "N3-D063",
+   "N3-D064",
+   "N3-D065"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T091",
+  "category": "案情关联分析",
+  "question": "案例DC-2023-8882的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为林某辉，还涉及XC-2024-5321、XC-2024-9532、DC-2023-6508；共同作案手法为冒充熟人借钱。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D031",
+   "N2-D032",
+   "N1-D032",
+   "N1-D033",
+   "N3-D062",
+   "N3-D063",
+   "N3-D064",
+   "N3-D065"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T092",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-1382的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为毛某燕，还涉及DC-2024-4958；共同作案手法为剪断车锁后推行离开。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D007",
+   "N2-D007",
+   "N3-D013",
+   "N3-D014"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T093",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-5178的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为白某凯，还涉及DC-2023-7009、XC-2024-6438、DC-2024-4744；共同作案手法为使用强磁开锁器破坏车锁。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D016",
+   "N2-D012",
+   "N1-D017",
+   "N2-D013",
+   "N3-D027",
+   "N3-D028",
+   "N3-D029",
+   "N3-D030"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T094",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-7386的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为易某浩，还涉及DC-2023-6830、XC-2023-8450、DC-2024-2394；共同作案手法为从未关闭的窗户攀爬进入。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D018",
+   "N2-D016",
+   "N2-D017",
+   "N1-D019",
+   "N3-D033",
+   "N3-D034",
+   "N3-D035",
+   "N3-D036"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T095",
+  "category": "案情关联分析",
+  "question": "案例XC-2024-3799的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为杨某颖，还涉及DC-2023-5700、DC-2024-3041；共同作案手法为从未关闭的窗户攀爬进入。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D030",
+   "N2-D030",
+   "N1-D031",
+   "N3-D059",
+   "N3-D060",
+   "N3-D061"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T096",
+  "category": "案情关联分析",
+  "question": "案例XC-2024-6438的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为白某凯，还涉及DC-2023-7009、DC-2024-4744、XC-2023-5178；共同作案手法为使用强磁开锁器破坏车锁。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D016",
+   "N2-D012",
+   "N1-D017",
+   "N2-D013",
+   "N3-D027",
+   "N3-D028",
+   "N3-D029",
+   "N3-D030"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T097",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-4621的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为董某宁，还涉及DC-2024-8033、XC-2023-1613、DC-2024-1229；共同作案手法为冒充公检法人员以涉嫌洗钱为由要求转账。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D010",
+   "N2-D008",
+   "N1-D011",
+   "N2-D009",
+   "N3-D017",
+   "N3-D018",
+   "N3-D019",
+   "N3-D020"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T098",
+  "category": "案情关联分析",
+  "question": "案例XC-2024-6858的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为陆某宁，还涉及DC-2023-4961、XC-2023-4232；共同作案手法为利用改装万能钥匙打开车锁。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D026",
+   "N2-D022",
+   "N2-D023",
+   "N3-D047",
+   "N3-D048",
+   "N3-D049"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T099",
+  "category": "案情关联分析",
+  "question": "案例DC-2023-1222的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为夏某峰，还涉及XC-2024-2871、XC-2024-8659；共同作案手法为使用强磁开锁器破坏车锁。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D035",
+   "N2-D034",
+   "N2-D035",
+   "N3-D068",
+   "N3-D069",
+   "N3-D070"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T100",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-5314的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为郭某鹏，还涉及DC-2023-1969、XC-2024-4611；共同作案手法为在公交车上用刀片划包。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D041",
+   "N2-D038",
+   "N2-D039",
+   "N3-D078",
+   "N3-D079",
+   "N3-D080"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T101",
+  "category": "案情关联分析",
+  "question": "案例DC-2023-1969的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为郭某鹏，还涉及XC-2023-5314、XC-2024-4611；共同作案手法为在公交车上用刀片划包。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D041",
+   "N2-D038",
+   "N2-D039",
+   "N3-D078",
+   "N3-D079",
+   "N3-D080"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T102",
+  "category": "案情关联分析",
+  "question": "案例DC-2023-1132的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为邹某斌，还涉及XC-2024-8234；共同作案手法为趁夜间翻越围墙进入。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D033",
+   "N1-D034",
+   "N3-D066",
+   "N3-D067"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T103",
+  "category": "案情关联分析",
+  "question": "案例DC-2024-8506的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为薛某燕，还涉及XC-2023-6190、XC-2023-3445、DC-2024-7105；共同作案手法为冒充公检法人员以涉嫌洗钱为由要求转账。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D042",
+   "N2-D040",
+   "N2-D041",
+   "N1-D043",
+   "N3-D081",
+   "N3-D082",
+   "N3-D083",
+   "N3-D084"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T104",
+  "category": "案情关联分析",
+  "question": "案例DC-2023-3560的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为邱某林，还涉及XC-2023-6605、DC-2024-4095；共同作案手法为剪断车锁后推行离开。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D020",
+   "N1-D023",
+   "N1-D024",
+   "N3-D042",
+   "N3-D043",
+   "N3-D044"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T105",
+  "category": "案情关联分析",
+  "question": "案例XC-2024-5095的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为梁某波，还涉及DC-2024-8450、DC-2024-5896；共同作案手法为趁车主临时停车未锁车之机。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D012",
+   "N2-D010",
+   "N1-D013",
+   "N3-D021",
+   "N3-D022",
+   "N3-D023"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T106",
+  "category": "案情关联分析",
+  "question": "案例DC-2024-6994的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为白某雪，还涉及XC-2024-4811、DC-2024-5686、XC-2023-2389；共同作案手法为趁车主临时停车未锁车之机。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D005",
+   "N1-D005",
+   "N1-D006",
+   "N2-D006",
+   "N3-D009",
+   "N3-D010",
+   "N3-D011",
+   "N3-D012"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T107",
+  "category": "案情关联分析",
+  "question": "案例DC-2023-8764的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为卢某涛，还涉及XC-2024-6254、DC-2024-6142；共同作案手法为趁人群拥挤顺手牵羊。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D011",
+   "N1-D014",
+   "N1-D015",
+   "N3-D024",
+   "N3-D025",
+   "N3-D026"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T108",
+  "category": "案情关联分析",
+  "question": "案例DC-2024-2394的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为易某浩，还涉及DC-2023-6830、XC-2023-8450、XC-2023-7386；共同作案手法为从未关闭的窗户攀爬进入。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D018",
+   "N2-D016",
+   "N2-D017",
+   "N1-D019",
+   "N3-D033",
+   "N3-D034",
+   "N3-D035",
+   "N3-D036"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T109",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-4203的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为白某霞，还涉及DC-2023-6562、DC-2024-6161；共同作案手法为冒充公检法人员以涉嫌洗钱为由要求转账。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D001",
+   "N2-D001",
+   "N1-D002",
+   "N3-D001",
+   "N3-D002",
+   "N3-D003"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T110",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-9556的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为梁某飞，还涉及DC-2024-7446、DC-2023-9809；共同作案手法为冒充快递员敲门踩点。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D020",
+   "N1-D021",
+   "N2-D018",
+   "N3-D037",
+   "N3-D038",
+   "N3-D039"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T111",
+  "category": "案情关联分析",
+  "question": "案例XC-2024-2871的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为夏某峰，还涉及DC-2023-1222、XC-2024-8659；共同作案手法为使用强磁开锁器破坏车锁。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D035",
+   "N2-D034",
+   "N2-D035",
+   "N3-D068",
+   "N3-D069",
+   "N3-D070"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T112",
+  "category": "案情关联分析",
+  "question": "案例DC-2024-6161的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为白某霞，还涉及DC-2023-6562、XC-2023-4203；共同作案手法为冒充公检法人员以涉嫌洗钱为由要求转账。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D001",
+   "N2-D001",
+   "N1-D002",
+   "N3-D001",
+   "N3-D002",
+   "N3-D003"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T113",
+  "category": "案情关联分析",
+  "question": "案例DC-2023-6508的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为林某辉，还涉及XC-2024-5321、XC-2024-9532、DC-2023-8882；共同作案手法为冒充熟人借钱。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D031",
+   "N2-D032",
+   "N1-D032",
+   "N1-D033",
+   "N3-D062",
+   "N3-D063",
+   "N3-D064",
+   "N3-D065"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T114",
+  "category": "案情关联分析",
+  "question": "案例XC-2023-2389的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为白某雪，还涉及XC-2024-4811、DC-2024-5686、DC-2024-6994；共同作案手法为趁车主临时停车未锁车之机。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D005",
+   "N1-D005",
+   "N1-D006",
+   "N2-D006",
+   "N3-D009",
+   "N3-D010",
+   "N3-D011",
+   "N3-D012"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T115",
+  "category": "案情关联分析",
+  "question": "案例DC-2023-9809的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为梁某飞，还涉及DC-2024-7446、XC-2023-9556；共同作案手法为冒充快递员敲门踩点。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D020",
+   "N1-D021",
+   "N2-D018",
+   "N3-D037",
+   "N3-D038",
+   "N3-D039"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T116",
+  "category": "案情关联分析",
+  "question": "案例DC-2024-7105的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为薛某燕，还涉及DC-2024-8506、XC-2023-6190、XC-2023-3445；共同作案手法为冒充公检法人员以涉嫌洗钱为由要求转账。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D042",
+   "N2-D040",
+   "N2-D041",
+   "N1-D043",
+   "N3-D081",
+   "N3-D082",
+   "N3-D083",
+   "N3-D084"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T117",
+  "category": "案情关联分析",
+  "question": "案例XC-2024-4479的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为孙某雪，还涉及XC-2024-9351、DC-2023-5773；共同作案手法为趁夜间翻越围墙进入。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D024",
+   "N1-D027",
+   "N2-D025",
+   "N3-D050",
+   "N3-D051",
+   "N3-D052"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T118",
+  "category": "案情关联分析",
+  "question": "案例DC-2024-4744的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为白某凯，还涉及DC-2023-7009、XC-2024-6438、XC-2023-5178；共同作案手法为使用强磁开锁器破坏车锁。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D016",
+   "N2-D012",
+   "N1-D017",
+   "N2-D013",
+   "N3-D027",
+   "N3-D028",
+   "N3-D029",
+   "N3-D030"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T119",
+  "category": "案情关联分析",
+  "question": "案例DC-2024-5686的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为白某雪，还涉及XC-2024-4811、DC-2024-6994、XC-2023-2389；共同作案手法为趁车主临时停车未锁车之机。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D005",
+   "N1-D005",
+   "N1-D006",
+   "N2-D006",
+   "N3-D009",
+   "N3-D010",
+   "N3-D011",
+   "N3-D012"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T120",
+  "category": "案情关联分析",
+  "question": "案例DC-2024-1490的犯罪嫌疑人还涉及哪些其他警情？这些案件的共同作案手法是什么？",
+  "answer": "犯罪嫌疑人为杨某雪，还涉及XC-2024-1304；共同作案手法为剪断车锁后推行离开。",
+  "evidence_nodes": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D038",
+   "N2-D037",
+   "N3-D074",
+   "N3-D075"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T121",
+  "category": "图文证据互证",
+  "question": "案例XC-2023-6214附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "蓝色电动自行车，车牌号云A·ZBAZW。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D028"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T122",
+  "category": "图文证据互证",
+  "question": "根据案例XC-2023-7386的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿蓝色夹克；监控点位为松林路农贸市场。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D017"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T123",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2024-5703的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿红色上衣；监控点位为和平路商业广场。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D078"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T124",
+  "category": "图文证据互证",
+  "question": "根据案例XC-2024-6404的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿黄色外套；监控点位为松林路小区地下车库。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D106"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T125",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2024-3041的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿绿色T恤；监控点位为东湖巷农贸市场。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D031"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T126",
+  "category": "图文证据互证",
+  "question": "案例XC-2023-9136附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "黑色三轮车，车牌号云A·JWTW8。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D104"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T127",
+  "category": "图文证据互证",
+  "question": "案例DC-2024-5166附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "红色面包车，车牌号云A·E9ZN6。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D107"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T128",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2023-9019的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿蓝色夹克；监控点位为滨江大道地铁站B口。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D022"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T129",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2023-5773的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿黑色上衣；监控点位为东湖巷商业广场。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D027"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T130",
+  "category": "图文证据互证",
+  "question": "案例XC-2024-5303附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "红色三轮车，车牌号云A·QQ0GU。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D097"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T131",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2023-8970的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿黄色外套；监控点位为金桥路小区地下车库。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D079"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T132",
+  "category": "图文证据互证",
+  "question": "根据案例XC-2023-6483的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿黑色上衣；监控点位为工业大道网吧。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D105"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T133",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2024-7128的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿灰色卫衣；监控点位为和平路小区地下车库。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D057"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T134",
+  "category": "图文证据互证",
+  "question": "案例XC-2024-1567附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "黑色两轮摩托车，车牌号云A·VTYTU。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D062"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T135",
+  "category": "图文证据互证",
+  "question": "案例XC-2023-2389附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "银灰色小型轿车，车牌号云A·FL6D9。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D006"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T136",
+  "category": "图文证据互证",
+  "question": "案例XC-2024-7366附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "黑色电动自行车，车牌号云A·MM2TW。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D072"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T137",
+  "category": "图文证据互证",
+  "question": "案例DC-2023-4026附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "黑色小型轿车，车牌号云A·EKXFH。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D036"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T138",
+  "category": "图文证据互证",
+  "question": "案例DC-2023-6517附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "红色三轮车，车牌号云A·3MX9Z。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D105"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T139",
+  "category": "图文证据互证",
+  "question": "根据案例XC-2024-1266的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿白色上衣；监控点位为西关巷农贸市场。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D073"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T140",
+  "category": "图文证据互证",
+  "question": "根据案例XC-2024-8234的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿灰色卫衣；监控点位为长乐街小区地下车库。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D033"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T141",
+  "category": "图文证据互证",
+  "question": "根据案例XC-2023-7982的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿蓝色夹克；监控点位为西关巷地铁站B口。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D021"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T142",
+  "category": "图文证据互证",
+  "question": "案例DC-2023-8880附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "白色面包车，车牌号云A·KF6P5。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D106"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T143",
+  "category": "图文证据互证",
+  "question": "案例XC-2024-6858附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "绿色两轮摩托车，车牌号云A·VADC3。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D023"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T144",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2023-6610的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿蓝色夹克；监控点位为东湖巷中学门口。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D028"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T145",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2023-9935的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿白色上衣；监控点位为春晖路城中村出租屋。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D101"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T146",
+  "category": "图文证据互证",
+  "question": "案例DC-2024-4958附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "银灰色两轮摩托车，车牌号云A·721Y3。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D007"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T147",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2024-9677的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿黄色外套；监控点位为柳岸巷网吧。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D045"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T148",
+  "category": "图文证据互证",
+  "question": "案例DC-2024-6446附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "黄色两轮摩托车，车牌号云A·XLGMK。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D054"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T149",
+  "category": "图文证据互证",
+  "question": "根据案例XC-2023-1895的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿绿色T恤；监控点位为建设大道农贸市场。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D109"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T150",
+  "category": "图文证据互证",
+  "question": "案例DC-2023-2259附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "红色小型轿车，车牌号云A·FJ4E9。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D077"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T151",
+  "category": "图文证据互证",
+  "question": "案例XC-2024-5042附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "白色电动自行车，车牌号云A·853WH。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D064"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T152",
+  "category": "图文证据互证",
+  "question": "案例DC-2023-3611附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "蓝色电动自行车，车牌号云A·NPMF4。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D067"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T153",
+  "category": "图文证据互证",
+  "question": "案例DC-2024-3994附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "白色电动自行车，车牌号云A·11DC4。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D096"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T154",
+  "category": "图文证据互证",
+  "question": "案例DC-2023-1295附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "绿色两轮摩托车，车牌号云A·MNRSP。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D097"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T155",
+  "category": "图文证据互证",
+  "question": "根据案例XC-2023-3445的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿白色上衣；监控点位为北站路夜市。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D041"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T156",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2024-7624的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿白色上衣；监控点位为金桥路网吧。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D071"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T157",
+  "category": "图文证据互证",
+  "question": "案例XC-2024-9173附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "蓝色三轮车，车牌号云A·NRXH6。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D074"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T158",
+  "category": "图文证据互证",
+  "question": "案例XC-2023-9473附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "绿色小型轿车，车牌号云A·275SR。",
+  "evidence_nodes": [
+   "N2"
+  ],
+  "evidence_docs": [
+   "N2-D056"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T159",
+  "category": "图文证据互证",
+  "question": "根据案例DC-2023-8642的附图，可疑人员的衣着特征是什么？监控点位在哪里？",
+  "answer": "可疑人员穿绿色T恤；监控点位为春晖路网吧。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D100"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T160",
+  "category": "图文证据互证",
+  "question": "案例DC-2024-6033附图中的嫌疑车辆是什么颜色、车牌号是多少？",
+  "answer": "绿色两轮摩托车，车牌号云A·EP1VM。",
+  "evidence_nodes": [
+   "N1"
+  ],
+  "evidence_docs": [
+   "N1-D095"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T161",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2023-9935的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2023年1月5日14时29分，犯罪嫌疑人邹某婷于2023年1月27日被抓获。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D101",
+   "N3-D130"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T162",
+  "category": "跨节点协同查询",
+  "question": "2024年12月25日发生在西城区青年路的盗窃电动车警情（XC-2024-3750），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为任某晨，于2025年1月24日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D075",
+   "N3-D114"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T163",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2024-2768的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2024年6月13日18时45分，犯罪嫌疑人方某静于2024年7月18日被抓获。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D087",
+   "N3-D119"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T164",
+  "category": "跨节点协同查询",
+  "question": "2023年5月22日发生在南湖区金桥路的入室盗窃警情（DC-2023-6397），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为叶某涛，于2023年7月9日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D093",
+   "N3-D121"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T165",
+  "category": "跨节点协同查询",
+  "question": "2024年3月11日发生在南湖区金桥路的交通肇事逃逸警情（DC-2024-2882），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为赵某杰，于2024年4月8日被抓获，给予行政拘留处罚，拘留10日。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D060",
+   "N3-D098"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T166",
+  "category": "跨节点协同查询",
+  "question": "2023年4月22日发生在西城区建设大道的入室盗窃警情（XC-2023-2201），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为徐某浩，于2023年6月9日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D050",
+   "N3-D093"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T167",
+  "category": "跨节点协同查询",
+  "question": "2024年3月25日发生在西城区西环路的交通肇事逃逸警情（XC-2024-1567），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为李某燕，于2024年5月23日被抓获，给予行政拘留处罚，拘留5日。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D062",
+   "N3-D108"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T168",
+  "category": "跨节点协同查询",
+  "question": "2023年7月14日发生在西城区西关巷的寻衅滋事警情（XC-2023-1654），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为江某欣，于2023年8月2日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D060",
+   "N3-D107"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T169",
+  "category": "跨节点协同查询",
+  "question": "2024年4月26日发生在西城区西关巷的电信网络诈骗警情（XC-2024-1266），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为熊某帆，于2024年5月22日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D073",
+   "N3-D113"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T170",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2024-8520的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2024年10月26日5时09分，犯罪嫌疑人梁某雪于2024年12月27日被抓获。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D050",
+   "N3-D089"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T171",
+  "category": "跨节点协同查询",
+  "question": "2023年2月16日发生在北山区工业大道的交通肇事逃逸警情（XC-2023-2552），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为贺某华，于2023年2月25日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D046",
+   "N3-D090"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T172",
+  "category": "跨节点协同查询",
+  "question": "2024年8月22日发生在南湖区柳岸巷的扒窃警情（DC-2024-9677），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为罗某涛，于2024年10月13日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D045",
+   "N3-D085"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T173",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2024-6525所涉案件的侦查教学案例中提取的证物编号和名称是什么？犯罪嫌疑人是谁？",
+  "answer": "证物编号WZ-2024-0515-01，名称为涉案手机一部；犯罪嫌疑人为汪某毅。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D049",
+   "N3-D088"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T174",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2023-8642的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2023年1月2日1时39分，犯罪嫌疑人梁某龙于2023年2月21日被抓获。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D100",
+   "N3-D129"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T175",
+  "category": "跨节点协同查询",
+  "question": "案例XC-2024-6233的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2024年9月5日20时13分，犯罪嫌疑人林某倩于2024年10月16日被抓获。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D078",
+   "N3-D117"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T176",
+  "category": "跨节点协同查询",
+  "question": "2023年2月6日发生在东城区滨江大道的电信网络诈骗警情（DC-2023-1094），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为吴某飞，于2023年2月17日被抓获，给予行政拘留处罚，拘留15日。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D063",
+   "N3-D101"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T177",
+  "category": "跨节点协同查询",
+  "question": "2024年5月18日发生在北山区北站路的交通肇事逃逸警情（XC-2024-6931），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为姜某宁，于2024年7月22日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D086",
+   "N3-D126"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T178",
+  "category": "跨节点协同查询",
+  "question": "2024年7月24日发生在北山区北站路的寻衅滋事警情（XC-2024-7682），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为秦某刚，于2024年9月1日被抓获，给予行政拘留处罚，拘留10日。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D070",
+   "N3-D110"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T179",
+  "category": "跨节点协同查询",
+  "question": "2024年11月17日发生在东城区和平路的寻衅滋事警情（DC-2024-5780），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为郭某梅，于2024年12月17日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D070",
+   "N3-D103"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T180",
+  "category": "跨节点协同查询",
+  "question": "案例XC-2024-8711的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2024年12月14日0时43分，犯罪嫌疑人萧某帅于2025年1月13日被抓获。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D071",
+   "N3-D111"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T181",
+  "category": "跨节点协同查询",
+  "question": "案例XC-2024-2737的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2024年5月11日7时25分，犯罪嫌疑人李某宁于2024年6月21日被抓获。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D099",
+   "N3-D137"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T182",
+  "category": "跨节点协同查询",
+  "question": "2023年9月26日发生在北山区松林路的扒窃警情（XC-2023-4894），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为范某帆，于2023年11月20日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D085",
+   "N3-D125"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T183",
+  "category": "跨节点协同查询",
+  "question": "2023年2月7日发生在南湖区南苑街的非法收购废旧金属警情（DC-2023-8659），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为马某宇，于2023年2月16日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D104",
+   "N3-D133"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T184",
+  "category": "跨节点协同查询",
+  "question": "案例XC-2024-6217的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2024年6月24日18时58分，犯罪嫌疑人熊某芳于2024年8月2日被抓获。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D052",
+   "N3-D094"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T185",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2023-2753所涉案件的侦查教学案例中提取的证物编号和名称是什么？犯罪嫌疑人是谁？",
+  "answer": "证物编号WZ-2023-1205-09，名称为涉案手机一部；犯罪嫌疑人为徐某龙。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D074",
+   "N3-D106"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T186",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2024-3416所涉案件的侦查教学案例中提取的证物编号和名称是什么？犯罪嫌疑人是谁？",
+  "answer": "证物编号WZ-2024-0714-07，名称为涉案手机一部；犯罪嫌疑人为韩某洋。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D082",
+   "N3-D115"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T187",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2024-2281的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2024年7月12日15时55分，犯罪嫌疑人石某明于2024年8月23日被抓获。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D056",
+   "N3-D097"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T188",
+  "category": "跨节点协同查询",
+  "question": "2023年5月17日发生在南湖区望湖大道的扒窃警情（DC-2023-6040），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为高某峰，于2023年6月12日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D052",
+   "N3-D092"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T189",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2024-7624所涉案件的侦查教学案例中提取的证物编号和名称是什么？犯罪嫌疑人是谁？",
+  "answer": "证物编号WZ-2024-0314-03，名称为涉案手机一部；犯罪嫌疑人为乔某燕。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D071",
+   "N3-D104"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T190",
+  "category": "跨节点协同查询",
+  "question": "2024年8月25日发生在南湖区柳岸巷的扒窃警情（DC-2024-2151），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为尹某峰，于2024年9月3日被抓获，刑事立案侦查。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D046",
+   "N3-D086"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T191",
+  "category": "跨节点协同查询",
+  "question": "2024年5月24日发生在西城区西关巷的寻衅滋事警情（XC-2024-1975），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为陆某俊，于2024年6月14日被抓获，给予行政拘留处罚，拘留10日。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D096",
+   "N3-D132"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T192",
+  "category": "跨节点协同查询",
+  "question": "案例XC-2024-5303的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2024年9月26日14时45分，犯罪嫌疑人侯某宁于2024年11月27日被抓获。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D097",
+   "N3-D134"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T193",
+  "category": "跨节点协同查询",
+  "question": "2024年1月9日发生在东城区滨江大道的非法收购废旧金属警情（DC-2024-5352），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为金某波，于2024年2月17日被抓获，给予行政拘留处罚，拘留5日。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D094",
+   "N3-D122"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T194",
+  "category": "跨节点协同查询",
+  "question": "2024年9月28日发生在北山区工业大道的盗窃电动车警情（XC-2024-2102），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为郝某斌，于2024年11月10日被抓获，给予行政拘留处罚，拘留5日。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D098",
+   "N3-D135"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T195",
+  "category": "跨节点协同查询",
+  "question": "2024年6月1日发生在北山区松林路的电信网络诈骗警情（XC-2024-6404），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为文某辉，于2024年6月20日被抓获，给予行政拘留处罚，拘留12日。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D106",
+   "N3-D142"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T196",
+  "category": "跨节点协同查询",
+  "question": "2024年5月2日发生在南湖区望湖大道的盗窃电动车警情（DC-2024-5166），犯罪嫌疑人是谁？最终如何处理？",
+  "answer": "犯罪嫌疑人为阎某伟，于2024年5月22日被抓获，给予行政拘留处罚，拘留7日。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D107",
+   "N3-D136"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T197",
+  "category": "跨节点协同查询",
+  "question": "案例XC-2023-7675的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2023年11月16日9时00分，犯罪嫌疑人丁某健于2023年11月26日被抓获。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D088",
+   "N3-D127"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T198",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2024-4486的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2024年8月15日3时30分，犯罪嫌疑人侯某鹏于2024年9月6日被抓获。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D110",
+   "N3-D139"
+  ],
+  "need_image": false,
+  "split": "test16"
+ },
+ {
+  "qid": "T199",
+  "category": "跨节点协同查询",
+  "question": "案例DC-2023-5237所涉案件的侦查教学案例中提取的证物编号和名称是什么？犯罪嫌疑人是谁？",
+  "answer": "证物编号WZ-2023-0205-06，名称为涉案手机一部；犯罪嫌疑人为吕某明。",
+  "evidence_nodes": [
+   "N1",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N1-D066",
+   "N3-D102"
+  ],
+  "need_image": true,
+  "split": "test16"
+ },
+ {
+  "qid": "T200",
+  "category": "跨节点协同查询",
+  "question": "案例XC-2024-5362的报警时间与犯罪嫌疑人被抓获的时间分别是什么？",
+  "answer": "报警时间为2024年9月27日12时13分，犯罪嫌疑人萧某浩于2024年10月12日被抓获。",
+  "evidence_nodes": [
+   "N2",
+   "N3"
+  ],
+  "evidence_docs": [
+   "N2-D080",
+   "N3-D118"
+  ],
+  "need_image": false,
+  "split": "test16"
+ }
+]
