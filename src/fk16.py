@@ -128,7 +128,12 @@ def id_match_name(name, ids):
 
 def en_name_in_q(name, q):
     n = name.strip().lower()
-    return len(n) >= 4 and re.search(r"(?<![a-z0-9])" + re.escape(n) + r"(?![a-z0-9])", q.lower()) is not None
+    if len(n) < 4:
+        return False
+    ql = q.lower()
+    if n not in ql:      # 先做子串判断再编译正则，结果与只用正则相同，只减少计算量
+        return False
+    return re.search(r"(?<![a-z0-9])" + re.escape(n) + r"(?![a-z0-9])", ql) is not None
 
 
 # ---------------------------------------------------------------- 2.3 节点检索
@@ -355,7 +360,7 @@ MISSING = r"未(明确|提及|载明|记载|查明|说明)|尚不清楚|不详|n
 
 
 def aggregate(q, ups, lang, cfg, tr):
-    if not cfg.get("conf", True):
+    if not cfg.get("conf", True) and not cfg.get("keep_verify"):   # keep_verify：去掉置信度但保留答案校验（消融“去掉拒答与置信度”）
         cands = ups
         tr["judge_called"] += 1
         return C(tr, "center", judge_prompt(q, cands, lang, with_conf=False), model=llm.CENTER_MODEL, max_tokens=500).strip()

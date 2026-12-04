@@ -1,15 +1,15 @@
-"""汇总论文表3至表6的结果，输出 final_tables.json。
+"""汇总论文表3至表7的结果，输出 final_tables.json。
 PSLib-QA：Fac-F1（总体、分类型、精确率、召回率）、配对bootstrap检验、上传字数、原文重合比例、最长连续重合字数。
 2WikiMultiHopQA：由评测模型从答复中抽取最终答案后计算EM与F1，另列分题型F1、显著性与上传内容指标。
 需先用 run16.py 跑完下列方法。精确率、召回率与答案抽取会调用评测模型，结果写入缓存。"""
 import json, re, sys, string, numpy as np
 from collections import defaultdict, Counter
 sys.path.insert(0, "src")
-import llm, metrics
+import llm, metrics, fk16
 from llm import pmap
 G = 20
 SD = dict(ours="ours", central="central", single="single", fedrag="fedrag_o", ragroute="ragroute",
-          fedrag_al="fedrag_al", ragroute_al="ragroute_al", nopar="nopar", nostep="nostep", noid="noid", ans1="ans1", ev1="ev1", ev="ev")
+          fedrag_al="fedrag_al", ragroute_al="ragroute_al", nopar="nopar", nostep="nostep", noid="noid", nogateconf="nogateconf", ans1="ans1", ev1="ev1", ev="ev")
 WK = dict(ours="ours", central="central", single="single", fedrag="fedrag_o", ragroute="ragroute",
           fedrag_al="fedrag_al", ragroute_al="ragroute_al", nopar="nopar", nostep="nostep", ans1="ans1", ev1="ev1", ev="ev")
 
@@ -76,6 +76,21 @@ def node_chars(r):
     return c.get("node_in", 0) + c.get("node_out", 0)
 
 
+def cand_stats(r):
+    """每题调用模型作答的节点次数，以及其中由不收藏证据的分馆给出的非“资料不足”候选数（错误候选数）。"""
+    ev = set(r.get("evidence_nodes") or []); wrong = answered = 0
+    for s in r["trace"]["steps"]:
+        for c in s["cands"]:
+            if c.get("gated"): continue
+            answered += 1
+            if c["node"] not in ev and not fk16.is_none(c["answer"]): wrong += 1
+    return wrong, answered
+
+
+def flagged(r, word):
+    return any(word in f for f in r["trace"]["flags"])
+
+
 out = {}
 # ---------------------------------------------------------------- PSLib
 gs = grams_of("data/sd3", ["N1", "N2", "N3", "N4", "N5"])
@@ -103,13 +118,15 @@ for k, R in S.items():
                  by={NAME.get(c, c): np.mean([r["fac_f1"] for r in R.values() if r["category"] == c]) for c in CATS},
                  upload=np.mean([o[0] for o in ov]), overlap=np.mean([o[1] for o in ov]), longest=np.mean([o[2] for o in ov]),
                  node_chars=np.mean([node_chars(r) for r in R.values()]),
+                 wrong_cands=np.mean([cand_stats(r)[0] for r in R.values()]), answered=np.mean([cand_stats(r)[1] for r in R.values()]),
+                 review=sum(flagged(r, "人工研判") for r in R.values()), fallback=sum(flagged(r, "回退") for r in R.values()),
                  sig_f1=None if k == "ours" else sig(S["ours"], R, "fac_f1"), sig_R=None if k == "ours" else sig(S["ours"], R, "R"))
 out["pslib"] = ps
 P = ("Question: {q}\nResponse: {a}\n\n"
      "Extract the final answer to the question from the response. Output only the answer itself as a short phrase, "
      "such as an entity name, a date, or yes/no, with no explanation. If the response gives no answer, output: unknown")
-gw = grams_of("data/2w16", ["N1", "N2", "N3", "N4", "N5"])
-W = {k: load(f"results/2w16_test/{v}.jsonl") for k, v in WK.items()}
+gw = grams_of("data/2w17", ["N1", "N2", "N3", "N4", "N5"])
+W = {k: load(f"results/2w17_test/{v}.jsonl") for k, v in WK.items()}
 wk = {}
 for k, R in W.items():
     rs = list(R.values())
@@ -122,12 +139,13 @@ for k, R in W.items():
                  em_raw=np.mean([r["em"] for r in R.values()]), f1_raw=np.mean([r["f1"] for r in R.values()]),
                  by={c: np.mean([r["xf1"] for r in R.values() if r["category"] == c]) for c in sorted({r["category"] for r in R.values()})},
                  upload=np.mean([o[0] for o in ov]), overlap=np.mean([o[1] for o in ov]), longest=np.mean([o[2] for o in ov]),
+                 review=sum(flagged(r, "人工研判") for r in R.values()), fallback=sum(flagged(r, "回退") for r in R.values()),
                  sig_f1=None if k == "ours" else sig(W["ours"], R, "xf1"), sig_em=None if k == "ours" else sig(W["ours"], R, "xem"))
     if k != "ours":
         cmpq = {q for q, r in W["ours"].items() if r["category"] in ("comparison", "bridge_comparison")}
         wk[k]["sig_cmp"] = sig({q: W["ours"][q] for q in cmpq}, {q: R[q] for q in cmpq}, "xf1")
 out["2wiki"] = wk
-# ---------------------------------------------------------------- 表7 析因实验：推理方式（分布式 ans / 集中式 ev）× 检索轮次（单轮 1 / 多轮）
+# ---------------------------------------------------------------- 表7 析因实验：推理方式（分布式 ans / 集中式 ev）× 下发方式（一次下发 1 / 按结构下发）
 def factorial(D, key):
     cells = dict(ans1=D["ans1"], ev1=D["ev1"], ours=D["ours"], ev=D["ev"])
     res = {k: dict(score=np.mean([r[key] for r in R.values()]),

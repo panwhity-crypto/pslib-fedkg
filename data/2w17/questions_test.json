@@ -27,9 +27,10 @@
    "Rod Amateau"
   ],
   "evidence_nodes": [
+   "N3",
    "N4"
   ],
-  "n_support_nodes": 1
+  "n_support_nodes": 2
  },
  {
   "qid": "WT003",
@@ -558,9 +559,10 @@
   ],
   "evidence_nodes": [
    "N1",
-   "N3"
+   "N3",
+   "N4"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 3
  },
  {
   "qid": "WT035",
@@ -655,9 +657,10 @@
    "Carl Reiner"
   ],
   "evidence_nodes": [
+   "N3",
    "N4"
   ],
-  "n_support_nodes": 1
+  "n_support_nodes": 2
  },
  {
   "qid": "WT041",
@@ -790,10 +793,9 @@
    "Malcolm St. Clair (filmmaker)"
   ],
   "evidence_nodes": [
-   "N3",
    "N4"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 1
  },
  {
   "qid": "WT049",
@@ -1058,10 +1060,11 @@
    "Irving Brecher"
   ],
   "evidence_nodes": [
+   "N1",
    "N3",
    "N4"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 3
  },
  {
   "qid": "WT065",
@@ -1075,10 +1078,11 @@
    "Jai Al-Attas"
   ],
   "evidence_nodes": [
+   "N1",
    "N3",
    "N4"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 3
  },
  {
   "qid": "WT066",
@@ -1108,9 +1112,10 @@
    "Mauro Bolognini"
   ],
   "evidence_nodes": [
+   "N1",
    "N3"
   ],
-  "n_support_nodes": 1
+  "n_support_nodes": 2
  },
  {
   "qid": "WT068",
@@ -1421,10 +1426,9 @@
    "Anthony Mann"
   ],
   "evidence_nodes": [
-   "N3",
    "N4"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 1
  },
  {
   "qid": "WT087",
@@ -1488,9 +1492,10 @@
   ],
   "evidence_nodes": [
    "N1",
-   "N3"
+   "N3",
+   "N4"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 3
  },
  {
   "qid": "WT091",
@@ -2001,10 +2006,9 @@
    "Wallace Fox"
   ],
   "evidence_nodes": [
-   "N3",
    "N4"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 1
  },
  {
   "qid": "WT122",
@@ -2103,10 +2107,9 @@
    "Herschell Gordon Lewis"
   ],
   "evidence_nodes": [
-   "N3",
-   "N4"
+   "N3"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 1
  },
  {
   "qid": "WT128",
@@ -2370,9 +2373,10 @@
    "Gérard Oury"
   ],
   "evidence_nodes": [
+   "N1",
    "N3"
   ],
-  "n_support_nodes": 1
+  "n_support_nodes": 2
  },
  {
   "qid": "WT144",
@@ -2456,10 +2460,9 @@
    "Bob Hoskins"
   ],
   "evidence_nodes": [
-   "N3",
-   "N4"
+   "N3"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 1
  },
  {
   "qid": "WT149",
@@ -2473,9 +2476,10 @@
    "Gérard Oury"
   ],
   "evidence_nodes": [
+   "N1",
    "N3"
   ],
-  "n_support_nodes": 1
+  "n_support_nodes": 2
  },
  {
   "qid": "WT150",
@@ -2689,9 +2693,10 @@
    "Ertem Eğilmez"
   ],
   "evidence_nodes": [
+   "N1",
    "N3"
   ],
-  "n_support_nodes": 1
+  "n_support_nodes": 2
  },
  {
   "qid": "WT163",
@@ -2722,9 +2727,10 @@
    "Kamal El Sheikh"
   ],
   "evidence_nodes": [
-   "N3"
+   "N3",
+   "N4"
   ],
-  "n_support_nodes": 1
+  "n_support_nodes": 2
  },
  {
   "qid": "WT165",
@@ -2879,10 +2885,9 @@
    "Anno Museum"
   ],
   "evidence_nodes": [
-   "N1",
    "N5"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 1
  },
  {
   "qid": "WT176",
@@ -3067,10 +3072,9 @@
    "Semi-Tough"
   ],
   "evidence_nodes": [
-   "N3",
    "N4"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 1
  },
  {
   "qid": "WT189",
@@ -3454,7 +3458,7 @@
   ],
   "evidence_nodes": [
    "N1",
-   "N3"
+   "N4"
   ],
   "n_support_nodes": 2
  },
@@ -3908,10 +3912,9 @@
    "Bayernhof Music Museum"
   ],
   "evidence_nodes": [
-   "N1",
    "N5"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 1
  },
  {
   "qid": "WT248",
@@ -4223,7 +4226,7 @@
    "Intelligence and the Japanese Civilian"
   ],
   "evidence_nodes": [
-   "N4"
+   "N3"
   ],
   "n_support_nodes": 1
  },
@@ -5221,9 +5224,10 @@
    "Ladislav Pejačević"
   ],
   "evidence_nodes": [
+   "N1",
    "N2"
   ],
-  "n_support_nodes": 1
+  "n_support_nodes": 2
  },
  {
   "qid": "WT340",
@@ -5421,7 +5425,7 @@
   ],
   "evidence_nodes": [
    "N1",
-   "N4"
+   "N5"
   ],
   "n_support_nodes": 2
  },
@@ -7003,10 +7007,9 @@
    "M. Karunanidhi"
   ],
   "evidence_nodes": [
-   "N1",
-   "N3"
+   "N1"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 1
  },
  {
   "qid": "WT465",
@@ -7829,9 +7832,10 @@
    "Alex da Kid"
   ],
   "evidence_nodes": [
+   "N1",
    "N5"
   ],
-  "n_support_nodes": 1
+  "n_support_nodes": 2
  },
  {
   "qid": "WT523",
@@ -8322,10 +8326,9 @@
    "Vladimir Gardin"
   ],
   "evidence_nodes": [
-   "N3",
    "N4"
   ],
-  "n_support_nodes": 2
+  "n_support_nodes": 1
  },
  {
   "qid": "WT558",

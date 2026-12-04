@@ -45,9 +45,10 @@
    "Fred Niblo"
   ],
   "evidence_nodes": [
+   "N3",
    "N4"
   ],
-  "n_support_nodes": 1
+  "n_support_nodes": 2
  },
  {
   "qid": "WD004",

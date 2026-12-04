@@ -15,8 +15,8 @@ data/
     questions_test16.json  测试集（5 类问题，200 题）
     questions_agg_test.json 测试集（关联汇总类，40 题）
     questions_test6.json   测试集合并文件（6 类问题，240 题）
-  2w16/                    2WikiMultiHopQA 划分
-    N1/ … N5/              5 个节点的段落
+  2w17/                    2WikiMultiHopQA 划分
+    N1/ … N5/              5 个节点的段落（HippoRAG 发布的完整语料，共 6119 段）
     questions_dev.json     开发集（60 题）
     questions_test.json    测试集（700 题）
   filler_bank.json         生成语料时使用的通用段落句库
@@ -67,12 +67,12 @@ python build_sd3k.py
 
 ```
 # PSLib-QA 测试集
-for m in ours nostep noid single central fedrag_o ragroute fedrag_al ragroute_al ans1 ev1 ev; do
+for m in ours nostep noid nogateconf single central fedrag_o ragroute fedrag_al ragroute_al ans1 ev1 ev; do
   python run16.py sd3 test6 $m
 done
 # 2WikiMultiHopQA 测试集
 for m in ours nopar nostep single central fedrag_o ragroute fedrag_al ragroute_al ans1 ev1 ev; do
-  python run16.py 2w16 test $m
+  python run16.py 2w17 test $m
 done
 ```
 
@@ -84,15 +84,16 @@ done
 | nopar | 去掉并行拆分 |
 | nostep | 去掉分步下发 |
 | noid | 去掉标识符匹配 |
+| nogateconf | 去掉拒答与置信度（各候选按相同置信度处理，答案校验照常进行） |
 | single | 单节点参照 |
 | central | 集中式参照 |
 | fedrag_o | FedRAG 原设置 |
 | ragroute | RAGRoute 原设置 |
 | fedrag_al | FedRAG 对齐设置 |
 | ragroute_al | RAGRoute 对齐设置 |
-| ans1 | 析因实验：分布式推理、单轮 |
-| ev1 | 析因实验：集中式推理、单轮 |
-| ev | 析因实验：集中式推理、多轮 |
+| ans1 | 析因实验：分布式推理、一次下发 |
+| ev1 | 析因实验：集中式推理、一次下发 |
+| ev | 析因实验：集中式推理、按结构下发（分步下发、并行拆分与回退） |
 
 汇总结果（精确率、召回率与 2WikiMultiHopQA 的答案抽取会调用评测模型）：
 
@@ -117,4 +118,11 @@ python make_agg_sd3.py     # 生成关联汇总类问题
 
 `questions_test6.json` 由 `questions_test16.json` 与 `questions_agg_test.json` 合并得到。`gen_sd.py` 中的 `FONT` 需改为本机可用的中文字体路径。
 
-2WikiMultiHopQA 的划分由 `prep_2w16.py` 生成，原始数据为 HippoRAG 发布的 1000 题子集，需放在 `data/2w/raw/2wikimultihopqa.json`。
+2WikiMultiHopQA 的划分由 `prep_2w17.py` 生成。原始数据为 HippoRAG 发布的 1000 题子集及其语料，需放在 `data/2w/raw/` 下：
+
+```
+data/2w/raw/2wikimultihopqa.json          # 1000 题
+data/2w/raw/2wikimultihopqa_corpus.json   # 语料，6119 段
+```
+
+两个文件可从 HippoRAG 仓库（OSU-NLP-Group/HippoRAG）的 `reproduce/dataset/` 目录下载。

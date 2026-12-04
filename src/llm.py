@@ -11,7 +11,8 @@ client = OpenAI(api_key=_key, base_url=BASE, timeout=120, max_retries=0)
 CACHE = os.environ.get("LLM_CACHE", os.path.join(os.path.dirname(__file__), "cache", "llm.sqlite"))
 os.makedirs(os.path.dirname(CACHE), exist_ok=True)
 _lock = threading.Lock()
-_db = sqlite3.connect(CACHE, check_same_thread=False)
+_db = sqlite3.connect(CACHE, check_same_thread=False, timeout=600)   # 多进程并发读写缓存时等待锁
+_db.execute("pragma journal_mode=WAL"); _db.execute("pragma synchronous=NORMAL")
 _db.execute("create table if not exists c (k text primary key, v text)")
 _db.commit()
 STATS = {"calls": 0, "cached": 0, "in_tok": 0, "out_tok": 0, "yuan": 0.0}
@@ -49,7 +50,10 @@ def _get(k):
     return r[0] if r else None
 def _put(k, v):
     with _lock:
-        _db.execute("insert or replace into c values (?,?)", (k, v)); _db.commit()
+        try:
+            _db.execute("insert or replace into c values (?,?)", (k, v)); _db.commit()
+        except sqlite3.OperationalError:
+            _db.rollback()   # 写缓存失败时回滚，避免未提交的事务占用锁；结果照常返回
 
 NODE_MODEL = os.environ.get("NODE_MODEL", "qwen-flash")     # 节点本地：Qwen3系列轻量模型
 CENTER_MODEL = os.environ.get("CENTER_MODEL", "qwen-plus")  # 中心：法官模型
