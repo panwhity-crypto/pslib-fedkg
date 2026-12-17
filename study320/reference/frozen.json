@@ -1,0 +1,53 @@
+{
+  "utc": "2026-12-17T10:39:17.349187+00:00",
+  "fingerprint": {
+    "inputs": "c62dce3a14aa282628eef47262cf68720cbd84479714806fe34660005f4ef487",
+    "indexes": {
+      "N1": "2657881055da75034a98aacc9294be30e68ab05a9a81ff06269f36052dcbc4a8",
+      "N2": "848c589c1977f0c48907f6df220460a2d56642b7712de371a0fe8fc491219710",
+      "N3": "8545784a207c6b73a957fa727cb0ce95798c218effa813bd5bb2ce57fa76aacf",
+      "N4": "42e2f0f170aeb10fe721e38af36455cdf338ca8ecddd3184536749e0b9e6bc69",
+      "N5": "0bc8fd1ca92199a08ccacee3baa0273baae39cffe40889266c2bb2c6a6d53b77",
+      "ALL": "4789787377d9f34d1f36e35b2fb7b888e8e287032324a4d9632229794adb26ed"
+    },
+    "manifest": "e0485405d374b70ddfbf5abbda0cd930f4c988188b6e68cafb775def287ab1fa",
+    "programs": {
+      "study320/method320.py": "c3fbe094acffb2653780ac3672381874bf34a7f58ad701118c19a6f58de73761",
+      "study320/design320.py": "98d174c98a617053a17a6c28cad5d95c12589933e14f806432c3c69624b313e9",
+      "study320/field320.py": "9ea0d97a06f2c006c6d1b883f48b2f8f9dcee0952ffd345569e4e9b68b531377",
+      "study320/fac320.py": "9ff4b2ec3df9e2b8a6203e3ef24f58511cd779329d875ae65fd1f2a46fb65a15",
+      "study320/execute320.py": "e887a21aef6be1d91c751d22ed119eb0faa09f6c2383dca66d43aad446d84374",
+      "study320/budget_client.py": "ceb8097173ac25535ccee93b1dd0537d8d84b3d6a7ca774fcd2beeeb1bfc47b4",
+      "study320/local_model.py": "0719e19d0cd2c72fd599c1584ae84e5e8c8bb3328410bed2d1a37fc64a44990e",
+      "study320/index320.py": "557b83b6bf7dda923665a844a927dedc66437ca3558c366e08cdd7592a685f89",
+      "study320/paths320.py": "22221d3374e5f9cc4c134de1f7acc3322f5335c4b80a6ffc9d85e0f7cc059ee2",
+      "src/baselines_orig.py": "314208ec9c709e09f9b384da908c8495b3bf6971769473530afdcea880334adb",
+      "src/fk16.py": "5766baa40a496524b7719dd2f0e439d394cb086b9c97270d3f99f748cc112909",
+      "src/fedkg.py": "945f3bb2cd3378458d85c06204f380a9fee82e61badad6282f03fd25e5fe916e",
+      "supplement/fk16_r11.py": "ea4226d72bc0b2e845d50356012af4162461dbe239a282742e148270ff4d1aa8",
+      "study320/PROTOCOL.md": "41113c9705a1b3dd4b2eebf104cafc620751b5c502856e4cfaa5fa9cbe1e13e5"
+    }
+  },
+  "seed": 121747,
+  "methods": [
+    "ours",
+    "ans1",
+    "ev",
+    "ev1",
+    "fedrag_al",
+    "central",
+    "nostep",
+    "nopar",
+    "noverify",
+    "noconf",
+    "single",
+    "noid",
+    "nogateconf",
+    "nogate",
+    "fedrag",
+    "ragroute_al",
+    "ragroute"
+  ],
+  "scoring": "fac320 and field320 strict",
+  "cap": 10
+}

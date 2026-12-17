@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:;">
+<title>PSLib-QA 中文实验逐题核查</title>
+<style>
+:root{--bg:#f4f6f7;--paper:white;--ink:#132c3d;--sub:#51677a;--rule:#dbe3e7;--blue:#114761;--green:#067167;--warn:#a34823;--soft:#edf7f5;font-family:"Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);font-size:14px;line-height:1.7;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body{margin:0}header{display:flex;align-items:center;justify-content:space-between;background:#123143;color:white;padding:13px 26px}h1,h2,h3,p{margin:0}h1{font-size:18px;font-weight:600}h1 b{color:#94dfce;font-size:13px;letter-spacing:.12em;margin-right:18px}header span{font-size:13px;color:#c8dce4}main{display:grid;grid-template-columns:315px minmax(0,1fr);max-width:1600px;margin:auto;min-height:calc(100vh - 60px)}
+aside{border-right:1px solid var(--rule);border-left:1px solid var(--rule);background:white;position:sticky;top:0;align-self:start;height:calc(100vh - 55px);overflow:hidden;display:flex;flex-direction:column}#filters{padding:15px;display:grid;grid-template-columns:1fr 1fr;gap:9px}button,input,select{min-width:0;border:1px solid #c6d5db;border-radius:5px;background:white;color:var(--ink);font:inherit;font-size:13px;padding:7px 10px}button,select{cursor:pointer}button:hover,button.active{border-color:var(--green);background:var(--soft)}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #18a58b;outline-offset:-2px}input,#status,#scope{grid-column:1/-1}#count{display:flex;justify-content:space-between;align-items:center;padding:8px 15px;color:var(--sub);font-size:12px;background:var(--bg);border-block:1px solid var(--rule)}
+#list{overflow-y:auto;flex:1}#list button{display:block;width:100%;text-align:left;border:0;border-radius:0;border-left:4px solid transparent;border-bottom:1px solid var(--rule);padding:11px 14px}#list button.active{border-left-color:var(--green)}#list button span{display:flex;gap:9px;align-items:center}#list small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block;font-size:12px;color:var(--sub);padding-top:2px}#list em{font-weight:650;margin-left:auto;font-size:13px}
+article{padding:20px 26px 40px;min-width:0;overflow-wrap:anywhere}.top{display:flex;gap:9px;align-items:center;margin-bottom:12px}.top b{font-size:15px;color:var(--green)}.top .step{margin-left:auto}.top span{color:var(--sub);font-size:13px}.top button{padding:4px 10px}button:disabled{opacity:.4;cursor:default}h2{font-size:19px;line-height:1.6;font-weight:600;margin-bottom:15px}h3{font-size:15px;margin:20px 0 9px}section,.card{border:1px solid var(--rule);border-radius:8px;background:white;padding:15px 18px;margin-bottom:12px}.answer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.answer .card{margin:0}.response{background:var(--soft);border-color:#c5e2dd}.caption{display:block;font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--sub);margin-bottom:6px}.response .caption{color:var(--green)}.text{white-space:pre-line}.small{font-size:12px;color:var(--sub)}.warning{color:var(--warn)}.pass{color:var(--green)}em{font-style:normal}.stat{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px;font-size:12px;color:var(--sub)}.stat b{font-size:16px;color:var(--ink);margin-right:5px}.stat .warning b{color:var(--warn)}.clear{margin:8px 0 0}.lead{border-left:3px solid #86b5bf;padding-left:12px}
+nav{display:flex;gap:6px;border-bottom:1px solid #bdcdd4;margin:22px 0 14px;overflow-x:auto}nav button{white-space:nowrap;font-weight:600;background:none;padding:8px 13px;border:0;border-radius:0;border-bottom:3px solid transparent;font-size:14px}nav button.active{color:var(--green);background:transparent;border-bottom-color:var(--green)}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}td,th{vertical-align:top;text-align:left;padding:8px 10px;border-bottom:1px solid #e0e7ea}th{font-weight:600;color:var(--sub);font-size:12px;white-space:nowrap}tr:last-child td{border-bottom:0}.num{white-space:nowrap;text-align:right}.link{cursor:pointer;color:var(--blue);padding:0;border:0;background:none;text-align:left;white-space:nowrap}.selected{background:var(--soft)}details{border-top:1px solid var(--rule);padding:10px 0}details:first-child{border:0}summary{cursor:pointer;color:var(--blue);font-weight:600}details p,details table{margin-top:7px}mark{background:#fff0bc;color:var(--ink);border-radius:2px;padding:1px}li{padding:2px 0}ol,ul{padding-left:20px;margin:8px 0}footer{font-size:12px;color:var(--sub);border-top:1px solid var(--rule);padding-top:13px;margin:22px 0 5px}
+@media(max-width:850px){main{display:block}aside{height:auto;position:static}#list{max-height:150px;flex:auto}article{padding:16px 14px}.answer{grid-template-columns:1fr}header span{display:none}header{padding:10px 14px}h1{font-size:16px}h1 b{display:block}#filters{padding:10px;grid-template-columns:1fr 1fr}#scope{grid-column:auto}.top{flex-wrap:wrap}.card,section{padding:12px}nav button{padding:8px}h2{font-size:16px}}@media print{aside,header span,.step,.top button,nav{display:none}main{display:block}article{padding:10px}body{background:white}section{break-inside:avoid}}
+</style>
+<header><h1><b>PSLib-QA</b>跨馆咨询逐题核查</h1><span>合成馆藏　/　冻结版本 U2　/　离线阅读</span></header>
+<main>
+<aside>
+<div id="filters">
+<select aria-label="实验范围" id="scope"></select><select aria-label="题型" id="cat"></select><select aria-label="筛选核查条件" id="status">
+<option value="all">所有结果</option><option value="miss">本文严格判定未答全</option><option value="loss">本文得分低于一次下发</option><option value="better">本文得分高于对齐 FedRAG</option><option value="worse">本文得分低于对齐 FedRAG</option><option value="chain">必答字段未能全程核对</option><option value="origin">发现原文连续重合</option><option value="review">模型标记待复核</option>
+</select>
+<input aria-label="搜索" id="search" placeholder="搜索题号、案号、问题或标准答案">
+</div><div id="count"></div><div id="list"></div>
+</aside>
+<article id="content"></article>
+</main>
+<script type="application/json" id="data">##DATA##</script>
+<script>
+'use strict';
+const {names,domains,records}=JSON.parse(document.querySelector('#data').textContent);
+const $=s=>document.getElementById(s);
+const enc=a=>String(a??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f=x=>Number(x).toFixed(3), opt=(k,t)=>'<option value="'+enc(k)+'">'+enc(t)+'</option>';
+const badge=x=>x.s===''?'不适用':x.s==='1'?'<em class="pass">答全</em>':'<em class="warning">未答全</em>';
+const tabNames=['方法对照','依据与出处','下发与回传','评分明细'];
+let picks=[],current='',view=0,method='ours';
+$('scope').innerHTML=Object.entries(domains).map(([k,v])=>opt(k,v+'（'+records.filter(x=>x.sp===k).length+' 题）')).join('');
+function resetCats(){
+ const z=records.filter(x=>x.sp===$('scope').value);
+ $('cat').innerHTML=opt('all','全部题型')+[...new Set(z.map(x=>x.cat))].map(v=>opt(v,v)).join('');
+}
+function filter(){
+ const c=$('cat').value,t=$('search').value.trim().toLowerCase(),status=$('status').value;
+ picks=records.filter(x=>{
+ if(x.sp!==$('scope').value || (c!=='all'&&x.cat!==c)||![x.id,x.q,x.g].join(' ').toLowerCase().includes(t))return false;
+ const o=x.a.find(a=>a.m==='ours'),b=x.a.find(a=>a.m==='fedrag_al'),s=x.a.find(a=>a.m==='ans1');
+ return {all:true,miss:o.s==='0',loss:s&&o.f<s.f-1e-10,better:b&&o.f>b.f+1e-10,worse:b&&o.f<b.f-1e-10,chain:x.trace.some(a=>!+a.linked),origin:+x.overlap?.covered>0,review:x.flags.includes('人工研判')}[status];
+ });
+ if(!picks.some(x=>x.id===current))current=picks[0]?.id;
+ $('count').innerHTML='<span>匹配 '+picks.length+' 题</span><span>本文 Fac-F1</span>';
+ $('list').innerHTML=picks.map(x=>'<button data-id="'+x.id+'"><span><b>'+x.id+'</b>'+enc(x.cat)+'<em>'+f(x.a[0].f)+'</em></span><small>'+enc(x.q)+'</small></button>').join('');
+ draw();
+}
+function source(x){
+ let h='<p class="small lead">核对原文中的所问值及其流转。字段命中只能说明相应文字可查，角色、归属和顺序仍需结合答复核实。</p>';
+ if(x.trace.length){
+ h+='<h3>必答事实的流转</h3><section class="scroll"><table><thead><tr><th>字段</th><th>来源</th><th>检出</th><th>回传</th><th>入选</th><th>终答</th></tr></thead><tbody>';
+ for(const z of x.trace)h+='<tr><td>'+enc(z.field)+'<br><b>'+enc(z.value)+'</b></td><td>'+enc(z.doc)+'</td>'+[z.retrieved,z.uploaded,z.eligible,z.in_answer].map(y=>+y?'<td class="pass">有</td>':'<td class="warning">无</td>').join('')+'</tr>';
+ h+='</tbody></table></section><h3>来源馆原文及候选答复</h3><section>';
+ for(const z of x.trace)h+='<details open><summary>'+enc(z.owner)+'　'+enc(z.field)+'　'+enc(z.gap)+'</summary><p>'+enc(z.fragment).replace(enc(z.value),'<mark>'+enc(z.value)+'</mark>')+'</p><p class="small">'+enc(z.source_answer||'未在该来源馆的回传中检出此值')+'</p></details>';
+ h+='</section>';
+ }
+ if(x.source.length)h+='<h3>标注依据</h3><section>'+x.source.map(([id,a,b])=>'<details><summary>'+enc(id)+'　'+enc(a)+'</summary><p class="text">'+enc(b)+'</p></details>').join('')+'</section>';
+ return h;
+}
+function steps(x){
+ return '<p class="small lead">仅展示本文方法。分馆收到请求后，若未命中任何指定编号或题名，可在调用模型前拒答。分值为合成置信度。</p>'+x.steps.map((s,i)=>'<h3>第 '+(i+1)+' 次下发</h3><section><p>'+enc(s.q)+'</p><div class="scroll"><table><thead><tr><th>节点</th><th>分值</th><th>分馆答复</th></tr></thead><tbody>'+s.c.map(([n,b,c,a])=>'<tr><td>'+enc(n)+'</td><td class="num">'+(b?'—':Number(c).toFixed(2))+'</td><td class="'+(b?'small':'')+'">'+(b?'前置拒答':enc(a))+'</td></tr>').join('')+'</tbody></table></div><p class="clear"><b>本步结论　</b>'+enc(s.a)+'</p></section>').join('')+(x.flags.length?'<p class="small">运行记录　'+enc(x.flags.join('、'))+'</p>':'');
+}
+function judge(a){
+ function list(pc,pv){return pc.length?'<ol>'+pc.map((t,i)=>'<li><span class="'+(pv[i]?'pass':'warning')+'">'+(pv[i]?'支持':pv[i]===0?'未支持':'未判定')+'</span>　'+enc(t)+'</li>').join('')+'</ol>':'<p class="small">未拆出可核对陈述。</p>'}
+ return '<h3>精确率　'+f(a.p)+'</h3><section><span class="caption">生成答案中的陈述能否从问题和标准答案推出</span>'+list(a.pc,a.pv)+'</section><h3>召回率　'+f(a.r)+'</h3><section><span class="caption">标准答案中的陈述能否从生成答案推出</span>'+list(a.gc,a.gv)+'</section><p class="small">原子陈述及判定来自同一评测模型，每侧最多 15 条。答全列独立采用冻结的字段匹配程序。</p>';
+}
+function compare(x,a){
+ return '<section class="scroll"><table><thead><tr><th>选择方法查看答复</th><th>Fac-F1</th><th>严格判定</th><th>上传字符</th><th>文本调用</th></tr></thead><tbody>'+x.a.map(y=>'<tr class="'+(a.m===y.m?'selected':'')+'"><td><button class="link" data-m="'+y.m+'">'+enc(names[y.m])+'</button></td><td class="num">'+f(y.f)+'</td><td>'+badge(y)+'</td><td class="num">'+(y.m==='single'||y.m==='central'?'—':y.u.toLocaleString('en'))+'</td><td class="num">'+y.c+'</td></tr>').join('')+'</tbody></table></section><p class="small">单馆与集中建库没有跨馆传输。调用量按推理逻辑次数统计，含完全相同请求的缓存命中，不含离线评分和向量化。</p>';
+}
+function draw(){
+ const i=picks.findIndex(x=>x.id===current),x=picks[i];
+ if(!x){$('content').innerHTML='<section>当前范围内没有符合条件的题目。请更换核查条件。</section>';return;}
+ const a=x.a.find(y=>y.m===method)||x.a[0];method=a.m;
+ for(const el of $('list').children)el.classList.toggle('active',el.dataset.id===current);
+ $('content').innerHTML='<div class="top"><b>'+x.id+'</b><span>'+enc(domains[x.sp])+'　'+enc(x.cat)+'</span><button class="step" data-move="-1" '+(i<1?'disabled':'')+'>上一题</button><button data-move="1" '+(i===picks.length-1?'disabled':'')+'>下一题</button></div><h2>'+enc(x.q)+'</h2><div class="answer"><div class="card"><span class="caption">标准答案</span><p class="text">'+enc(x.g)+'</p></div><div class="card response"><span class="caption">'+enc(names[a.m])+'</span><p class="text">'+enc(a.a||'无可用答复')+'</p><div class="stat"><span><b>'+f(a.f)+'</b>Fac-F1</span>'+(a.s===''?'':badge(a))+'<span><b>'+a.c+'</b>次文本调用</span></div>'+(a.b?'<p class="small">'+enc(a.b)+'</p>':'')+'</div></div>'+
+ '<nav>'+tabNames.map((t,k)=>'<button data-view="'+k+'" class="'+(view===k?'active':'')+'">'+t+'</button>').join('')+'</nav>'+
+ [()=>compare(x,a),()=>source(x),()=>steps(x),()=>judge(a)][view]()+
+ '<footer>'+(x.overlap?'本文上传 '+x.overlap.upload+' 字，原文连续重合覆盖 '+x.overlap.covered+' 字，最长覆盖 '+x.overlap.longest+' 字。':'')+' 结果按冻结记录展示。主实验以外各组单列，未合入 320 题。题目及馆藏均为虚构。</footer>';
+}
+$('scope').onchange=()=>{resetCats();$('status').value='all';$('search').value='';method='ours';filter()};
+$('cat').onchange=$('status').onchange=$('search').oninput=filter;
+$('list').onclick=e=>{const t=e.target.closest('[data-id]');if(!t)return;current=t.dataset.id;draw();if(window.innerWidth<=850)$('content').scrollIntoView();else window.scrollTo(0,0)};
+$('content').onclick=e=>{const d=e.target.closest('button')?.dataset;if(!d)return;
+ if(d.move){current=picks[picks.findIndex(x=>x.id===current)+Number(d.move)].id;draw();$('list').querySelector('.active')?.scrollIntoView({block:'nearest'});return}
+ if(d.view!==undefined){view=Number(d.view);if([1,2].includes(view))method='ours'}
+ if(d.m)method=d.m;
+ draw();
+};
+resetCats();filter();
+</script>
+</html>
