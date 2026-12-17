@@ -2,6 +2,17 @@
 
 本仓库包含论文《基于分布式推理的公安图书馆跨馆联邦检索研究》使用的数据集与代码。
 
+## 从论文表格核对实验
+
+在仓库根目录运行下列命令。离线复算使用 Python 3.12 标准库，无须密钥或安装模型依赖。
+
+```bash
+python -X utf8 supplement/reproduce.py
+python -X utf8 supplement/run.py
+```
+
+第一条命令重新生成补测任务，核对 10 个文件的 SHA-256、评分器测试及逐题数值，输出到 `work/tables/`。第二条只展示补测运行规模。下文的建库、在线推理和评测会产生模型调用费用。原版主实验与 R1.1 补测的版本、指标及复算范围见[实验对照说明](supplement/README.md)。
+
 ## 目录结构
 
 ```
@@ -67,7 +78,7 @@ python build_sd3k.py
 
 ```
 # PSLib-QA 测试集
-for m in ours nostep noid nogateconf single central fedrag_o ragroute fedrag_al ragroute_al ans1 ev1 ev; do
+for m in ours nopar nostep noverify noid nogateconf single central fedrag_o ragroute fedrag_al ragroute_al ans1 ev1 ev; do
   python run16.py sd3 test6 $m
 done
 # 2WikiMultiHopQA 测试集
@@ -81,6 +92,7 @@ done
 | 名称 | 含义 |
 |---|---|
 | ours | 本文方法 |
+| noverify | 关闭答案聚合后的一致性校验 |
 | nopar | 去掉并行拆分 |
 | nostep | 去掉分步下发 |
 | noid | 去掉标识符匹配 |
@@ -101,7 +113,7 @@ done
 python final_tables.py
 ```
 
-各模型的 temperature 均为 0，模型调用结果缓存在 `src/cache/llm.sqlite`。
+文本生成默认 temperature 为 0，答案一致性检查未通过后重新聚合时为 0.3，模型调用结果缓存在 `src/cache/llm.sqlite`。
 
 ## 数据集生成
 

@@ -1,0 +1,111 @@
+table,row,column,category,label,dataset,method,field,corrected
+3,2,2,FedRAG原设置,PSLib-QA Fac-F1,sd3,fedrag_o,score,0.463
+3,2,3,FedRAG原设置,2WikiMultiHopQA EM,2w17,fedrag_o,em,0.410
+3,2,4,FedRAG原设置,2WikiMultiHopQA F1,2w17,fedrag_o,score,0.491
+3,3,2,FedRAG对齐设置,PSLib-QA Fac-F1,sd3,fedrag_al,score,0.705
+3,3,3,FedRAG对齐设置,2WikiMultiHopQA EM,2w17,fedrag_al,em,0.367
+3,3,4,FedRAG对齐设置,2WikiMultiHopQA F1,2w17,fedrag_al,score,0.447
+3,4,2,RAGRoute原设置,PSLib-QA Fac-F1,sd3,ragroute,score,0.458
+3,4,3,RAGRoute原设置,2WikiMultiHopQA EM,2w17,ragroute,em,0.441
+3,4,4,RAGRoute原设置,2WikiMultiHopQA F1,2w17,ragroute,score,0.507
+3,5,2,RAGRoute对齐设置,PSLib-QA Fac-F1,sd3,ragroute_al,score,0.660
+3,5,3,RAGRoute对齐设置,2WikiMultiHopQA EM,2w17,ragroute_al,em,0.403
+3,5,4,RAGRoute对齐设置,2WikiMultiHopQA F1,2w17,ragroute_al,score,0.467
+3,6,2,单节点参照,PSLib-QA Fac-F1,sd3,single,score,0.467
+3,6,3,单节点参照,2WikiMultiHopQA EM,2w17,single,em,0.143
+3,6,4,单节点参照,2WikiMultiHopQA F1,2w17,single,score,0.156
+3,7,2,本文方法,PSLib-QA Fac-F1,sd3,ours,score,0.845
+3,7,3,本文方法,2WikiMultiHopQA EM,2w17,ours,em,0.614
+3,7,4,本文方法,2WikiMultiHopQA F1,2w17,ours,score,0.688
+3,8,2,集中式参照,PSLib-QA Fac-F1,sd3,central,score,0.849
+3,8,3,集中式参照,2WikiMultiHopQA EM,2w17,central,em,0.613
+3,8,4,集中式参照,2WikiMultiHopQA F1,2w17,central,score,0.690
+4,2,3,PSLib-QA,上传字数,sd3,fedrag_o,upload,34209
+4,2,4,PSLib-QA,原文重合比例,sd3,fedrag_o,overlap,0.909
+4,2,5,PSLib-QA,最长连续重合字数,sd3,fedrag_o,longest,8200
+4,3,3,PSLib-QA,上传字数,sd3,fedrag_al,upload,31794
+4,3,4,PSLib-QA,原文重合比例,sd3,fedrag_al,overlap,0.894
+4,3,5,PSLib-QA,最长连续重合字数,sd3,fedrag_al,longest,6758
+4,4,3,PSLib-QA,上传字数,sd3,ragroute,upload,114867
+4,4,4,PSLib-QA,原文重合比例,sd3,ragroute,overlap,0.824
+4,4,5,PSLib-QA,最长连续重合字数,sd3,ragroute,longest,38194
+4,5,3,PSLib-QA,上传字数,sd3,ragroute_al,upload,14950
+4,5,4,PSLib-QA,原文重合比例,sd3,ragroute_al,overlap,0.805
+4,5,5,PSLib-QA,最长连续重合字数,sd3,ragroute_al,longest,5220
+4,6,3,PSLib-QA,上传字数,sd3,ours,upload,245
+4,6,4,PSLib-QA,原文重合比例,sd3,ours,overlap,0.048
+4,6,5,PSLib-QA,最长连续重合字数,sd3,ours,longest,10
+4,7,3,2WikiMultiHopQA,上传字数,2w17,fedrag_o,upload,19795
+4,7,4,2WikiMultiHopQA,原文重合比例,2w17,fedrag_o,overlap,1.000
+4,7,5,2WikiMultiHopQA,最长连续重合字数,2w17,fedrag_o,longest,4673
+4,8,3,2WikiMultiHopQA,上传字数,2w17,fedrag_al,upload,33172
+4,8,4,2WikiMultiHopQA,原文重合比例,2w17,fedrag_al,overlap,1.000
+4,8,5,2WikiMultiHopQA,最长连续重合字数,2w17,fedrag_al,longest,6638
+4,9,3,2WikiMultiHopQA,上传字数,2w17,ragroute,upload,57268
+4,9,4,2WikiMultiHopQA,原文重合比例,2w17,ragroute,overlap,1.000
+4,9,5,2WikiMultiHopQA,最长连续重合字数,2w17,ragroute,longest,17209
+4,10,3,2WikiMultiHopQA,上传字数,2w17,ragroute_al,upload,14791
+4,10,4,2WikiMultiHopQA,原文重合比例,2w17,ragroute_al,overlap,1.000
+4,10,5,2WikiMultiHopQA,最长连续重合字数,2w17,ragroute_al,longest,6320
+4,11,3,2WikiMultiHopQA,上传字数,2w17,ours,upload,422
+4,11,4,2WikiMultiHopQA,原文重合比例,2w17,ours,overlap,0.130
+4,11,5,2WikiMultiHopQA,最长连续重合字数,2w17,ours,longest,33
+5,2,2,资料信息提取,完整方法,sd3,ours,score,0.918
+5,2,3,资料信息提取,去掉分步下发,sd3,nostep,score,0.923
+5,2,4,资料信息提取,去掉标识符匹配,sd3,noid,score,0.850
+5,2,5,资料信息提取,去掉拒答与置信度,sd3,nogateconf,score,0.914
+5,3,2,法律条文匹配,完整方法,sd3,ours,score,0.855
+5,3,3,法律条文匹配,去掉分步下发,sd3,nostep,score,0.122
+5,3,4,法律条文匹配,去掉标识符匹配,sd3,noid,score,0.737
+5,3,5,法律条文匹配,去掉拒答与置信度,sd3,nogateconf,score,0.834
+5,4,2,关联资料查询,完整方法,sd3,ours,score,0.694
+5,4,3,关联资料查询,去掉分步下发,sd3,nostep,score,0.564
+5,4,4,关联资料查询,去掉标识符匹配,sd3,noid,score,0.725
+5,4,5,关联资料查询,去掉拒答与置信度,sd3,nogateconf,score,0.624
+5,5,2,图文证据互证,完整方法,sd3,ours,score,0.902
+5,5,3,图文证据互证,去掉分步下发,sd3,nostep,score,0.902
+5,5,4,图文证据互证,去掉标识符匹配,sd3,noid,score,0.654
+5,5,5,图文证据互证,去掉拒答与置信度,sd3,nogateconf,score,0.843
+5,6,2,跨节点协同查询,完整方法,sd3,ours,score,0.898
+5,6,3,跨节点协同查询,去掉分步下发,sd3,nostep,score,0.898
+5,6,4,跨节点协同查询,去掉标识符匹配,sd3,noid,score,0.724
+5,6,5,跨节点协同查询,去掉拒答与置信度,sd3,nogateconf,score,0.870
+5,7,2,关联汇总,完整方法,sd3,ours,score,0.806
+5,7,3,关联汇总,去掉分步下发,sd3,nostep,score,0.806
+5,7,4,关联汇总,去掉标识符匹配,sd3,noid,score,0.798
+5,7,5,关联汇总,去掉拒答与置信度,sd3,nogateconf,score,0.727
+5,8,2,总体,完整方法,sd3,ours,score,0.845
+5,8,3,总体,去掉分步下发,sd3,nostep,score,0.702
+5,8,4,总体,去掉标识符匹配,sd3,noid,score,0.748
+5,8,5,总体,去掉拒答与置信度,sd3,nogateconf,score,0.802
+6,2,2,组合类,完整方法,2w17,ours,score,0.487
+6,2,3,组合类,去掉并行拆分,2w17,nopar,score,0.487
+6,2,4,组合类,去掉分步下发,2w17,nostep,score,0.162
+6,3,2,比较类,完整方法,2w17,ours,score,0.889
+6,3,3,比较类,去掉并行拆分,2w17,nopar,score,0.785
+6,3,4,比较类,去掉分步下发,2w17,nostep,score,0.889
+6,4,2,推理类,完整方法,2w17,ours,score,0.550
+6,4,3,推理类,去掉并行拆分,2w17,nopar,score,0.550
+6,4,4,推理类,去掉分步下发,2w17,nostep,score,0.402
+6,5,2,桥接比较类,完整方法,2w17,ours,score,0.896
+6,5,3,桥接比较类,去掉并行拆分,2w17,nopar,score,0.372
+6,5,4,桥接比较类,去掉分步下发,2w17,nostep,score,0.152
+6,6,2,总体,完整方法,2w17,ours,score,0.688
+6,6,3,总体,去掉并行拆分,2w17,nopar,score,0.540
+6,6,4,总体,去掉分步下发,2w17,nostep,score,0.363
+7,2,2,分布式推理·一次下发,PSLib-QA Fac-F1,sd3,ans1,score,0.702
+7,2,4,分布式推理·一次下发,PSLib-QA上传字数,sd3,ans1,upload,195
+7,2,3,分布式推理·一次下发,2WikiMultiHopQA F1,2w17,ans1,score,0.389
+7,2,5,分布式推理·一次下发,2WikiMultiHopQA上传字数,2w17,ans1,upload,366
+7,3,2,集中式推理·一次下发,PSLib-QA Fac-F1,sd3,ev1,score,0.761
+7,3,4,集中式推理·一次下发,PSLib-QA上传字数,sd3,ev1,upload,16826
+7,3,3,集中式推理·一次下发,2WikiMultiHopQA F1,2w17,ev1,score,0.384
+7,3,5,集中式推理·一次下发,2WikiMultiHopQA上传字数,2w17,ev1,upload,19307
+7,4,2,分布式推理·按结构下发,PSLib-QA Fac-F1,sd3,ours,score,0.845
+7,4,4,分布式推理·按结构下发,PSLib-QA上传字数,sd3,ours,upload,245
+7,4,3,分布式推理·按结构下发,2WikiMultiHopQA F1,2w17,ours,score,0.688
+7,4,5,分布式推理·按结构下发,2WikiMultiHopQA上传字数,2w17,ours,upload,422
+7,5,2,集中式推理·按结构下发,PSLib-QA Fac-F1,sd3,ev,score,0.856
+7,5,4,集中式推理·按结构下发,PSLib-QA上传字数,sd3,ev,upload,22142
+7,5,3,集中式推理·按结构下发,2WikiMultiHopQA F1,2w17,ev,score,0.688
+7,5,5,集中式推理·按结构下发,2WikiMultiHopQA上传字数,2w17,ev,upload,43646

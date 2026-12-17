@@ -374,7 +374,7 @@ def aggregate(q, ups, lang, cfg, tr):
         return valid[0]["answer"]
     tr["judge_called"] += 1
     a = C(tr, "center", judge_prompt(q, valid, lang), model=llm.CENTER_MODEL, max_tokens=500).strip()
-    if not is_none(a) and not consistent(q, a, valid, tr):
+    if cfg.get("verify", True) and not is_none(a) and not consistent(q, a, valid, tr):
         a2 = C(tr, "center", judge_prompt(q, valid, lang), model=llm.CENTER_MODEL, max_tokens=500, temperature=0.3, tag="retry").strip()
         if not is_none(a2) and consistent(q, a2, valid, tr):
             a = a2

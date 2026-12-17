@@ -1,0 +1,10 @@
+work/
+.venv/
+__pycache__/
+*.pyc
+*.sqlite*
+*.pkl
+.env*
+*.key
+cache/
+results*/

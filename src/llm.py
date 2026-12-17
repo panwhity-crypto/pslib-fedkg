@@ -56,9 +56,9 @@ def _put(k, v):
             _db.rollback()   # 写缓存失败时回滚，避免未提交的事务占用锁；结果照常返回
 
 NODE_MODEL = os.environ.get("NODE_MODEL", "qwen-flash")     # 节点本地：Qwen3系列轻量模型
-CENTER_MODEL = os.environ.get("CENTER_MODEL", "qwen-plus")  # 中心：法官模型
-SUM_MODEL = os.environ.get("SUM_MODEL", "qwen-plus")        # 摘要模型（论文为GPT-4o）
-EVAL_MODEL = os.environ.get("EVAL_MODEL", "qwen-max")       # RAGAS评测模型
+CENTER_MODEL = os.environ.get("CENTER_MODEL", "qwen-flash")
+SUM_MODEL = os.environ.get("SUM_MODEL", "qwen-flash")
+EVAL_MODEL = os.environ.get("EVAL_MODEL", "qwen-flash")
 VL_MODEL = os.environ.get("VL_MODEL", "qwen3-vl-plus")
 EMB_MODEL = os.environ.get("EMB_MODEL", "text-embedding-v4")
 
@@ -91,10 +91,12 @@ def chat(prompt, model=None, system=None, temperature=0.0, max_tokens=1500, tag=
     return out
 
 
+CACHE_SCOPE = ""  # Optional per-question namespace for sequential supplemental runs.
+
 def _chat(prompt, model=None, system=None, temperature=0.0, max_tokens=1500, tag="", json_mode=False):
     model = model or NODE_MODEL
     msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
-    k = hashlib.sha256(json.dumps([model, msgs, temperature, max_tokens, tag, json_mode], ensure_ascii=False).encode()).hexdigest()
+    k = hashlib.sha256(json.dumps([model, msgs, temperature, max_tokens, tag, json_mode] + ([CACHE_SCOPE] if CACHE_SCOPE else []), ensure_ascii=False).encode()).hexdigest()
     v = _get(k)
     if v is not None:
         STATS["cached"] += 1; return v

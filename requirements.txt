@@ -9,3 +9,4 @@ scikit-learn
 pillow
 jieba
 gmssl
+rank_bm25

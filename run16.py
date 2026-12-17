@@ -3,7 +3,7 @@
 用法：python run16.py DATASET SPLIT METHOD
   DATASET: sd3 | 2w17
   SPLIT:   dev | agg_dev | test6（sd3）；dev | test（2w17）
-  METHOD:  ours | ans1 | ev | ev1 | nopar | nostep | noid | nogateconf | noconf | nokg | single | central | fedrag_o | ragroute | fedrag_al | ragroute_al
+  METHOD:  ours | ans1 | ev | ev1 | nopar | nostep | noid | noverify | nogate | nogateconf | noconf | nokg | single | central | fedrag_o | ragroute | fedrag_al | ragroute_al
 环境变量：NQ（只跑前N题，按题型轮流取）、K（FedRAG中心保留块数）、QW（并发题数）、BUDGET_YUAN（本次运行花费上限）、TAG（输出名后缀）
 """
 import os, sys, json, time, re, string
@@ -87,7 +87,7 @@ def em_f1(pred, gold):
     return em, 2 * pr * rc / (pr + rc), float(g in p)
 
 
-CFGS = dict(ours={}, ans1=dict(step=False, par=False), ev=dict(agg="evidence"), ev1=dict(agg="evidence", step=False, par=False), nopar=dict(par=False), nostep=dict(step=False), noconf=dict(conf=False), noid=dict(idmatch=False), nogate=dict(gate=False), nokg=dict(nokg=True), nogateconf=dict(gate=False, conf=False, keep_verify=True),
+CFGS = dict(ours={}, ans1=dict(step=False, par=False), ev=dict(agg="evidence"), ev1=dict(agg="evidence", step=False, par=False), nopar=dict(par=False), nostep=dict(step=False), noconf=dict(conf=False), noid=dict(idmatch=False), nogate=dict(gate=False), noverify=dict(verify=False), nokg=dict(nokg=True), nogateconf=dict(gate=False, conf=False, keep_verify=True),
             single={}, central={})
 
 

@@ -9,7 +9,7 @@ import llm, metrics, fk16
 from llm import pmap
 G = 20
 SD = dict(ours="ours", central="central", single="single", fedrag="fedrag_o", ragroute="ragroute",
-          fedrag_al="fedrag_al", ragroute_al="ragroute_al", nopar="nopar", nostep="nostep", noid="noid", nogateconf="nogateconf", ans1="ans1", ev1="ev1", ev="ev")
+          fedrag_al="fedrag_al", ragroute_al="ragroute_al", nopar="nopar", nostep="nostep", noid="noid", noverify="noverify", nogateconf="nogateconf", ans1="ans1", ev1="ev1", ev="ev")
 WK = dict(ours="ours", central="central", single="single", fedrag="fedrag_o", ragroute="ragroute",
           fedrag_al="fedrag_al", ragroute_al="ragroute_al", nopar="nopar", nostep="nostep", ans1="ans1", ev1="ev1", ev="ev")
 

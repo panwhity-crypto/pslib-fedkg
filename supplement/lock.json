@@ -1,0 +1,12 @@
+{
+  "dev_cases.json": "5582012a475d85eb60a28b1b94cb6243c01128dc58d3564a534e95a4f8992684",
+  "dev_docs.json": "a89f6e92e24e77e682a4bdb7fa165efda68e9c951237afb61afdb7a9eaccb74b",
+  "dev_questions.json": "a8773429c254b476867abd8a57042a5547ff7ec50e39a3c4e9e0a23bd508d5e1",
+  "repeats.json": "c01dab2a4ee8c799a9f60cf5a30d9a5a0e856a08252e66ffc204cc64fd5fb5fb",
+  "test_cases.json": "5dd6d4cd879f2e05df344ca8498f23f41b6baa1890954771c1088ddb86937faa",
+  "test_docs.json": "4e88706eda9fd2d92e1c9969c563cecb7f745f4b2886337ff9b1fa28e9e1e838",
+  "test_questions.json": "a4b653c2e90d8ff0bb23f8669ced799fae77eb2cb64140e8671824d26dc16416",
+  "validation_cases.json": "261b945f2efc41196e7eb9b68b62e74fb1b7e4230976d619d77dfba29321f1f6",
+  "validation_docs.json": "666640f26c0738fbb1fcbce04daca98bbfe53dae93264c162b0cc42180579ffa",
+  "validation_questions.json": "68a166ceb07dc18a86505fe1f9309de381396a8bd48819c4353eef436ee26b5d"
+}
